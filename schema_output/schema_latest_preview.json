@@ -18142,11 +18142,9 @@
                 "Common.Header": {
                     "type": "object",
                     "required": [
-                        "type",
-                        "name",
-                        "version"
+                        "type"
                     ],
-                    "unevaluatedProperties": false,
+                    "additionalProperties": false,
                     "properties": {
                         "type": {
                             "type": "string",
@@ -18159,11 +18157,74 @@
                             ]
                         },
                         "name": {
-                            "type": "string"
+                            "type": [
+                                "string",
+                                "null"
+                            ],
+                            "default": null
                         },
                         "version": {
                             "type": "string",
                             "pattern": "^[1-9][0-9]*\\.([1-9][0-9]*|0)$"
+                        },
+                        "requestId": {
+                            "type": [
+                                "integer",
+                                "null"
+                            ],
+                            "default": null,
+                            "minimum": 1,
+                            "maximum": 4294967295
+                        },
+                        "timeout": {
+                            "type": "integer",
+                            "default": 0,
+                            "minimum": 0
+                        },
+                        "status": {
+                            "type": [
+                                "string",
+                                "null"
+                            ],
+                            "enum": [
+                                "invalidMessage",
+                                "invalidRequestID",
+                                "tooManyRequests"
+                            ],
+                            "default": null
+                        },
+                        "completionCode": {
+                            "type": [
+                                "string",
+                                "null"
+                            ],
+                            "default": null,
+                            "enum": [
+                                "commandErrorCode",
+                                "canceled",
+                                "deviceNotReady",
+                                "hardwareError",
+                                "internalError",
+                                "invalidCommand",
+                                "timeOut",
+                                "unsupportedCommand",
+                                "invalidData",
+                                "userError",
+                                "unsupportedData",
+                                "fraudAttempt",
+                                "sequenceError",
+                                "authorizationRequired",
+                                "noCommandNonce",
+                                "invalidToken",
+                                "invalidTokenNonce",
+                                "invalidTokenHMAC",
+                                "invalidTokenFormat",
+                                "invalidTokenKeyNoValue",
+                                "notEnoughSpace"
+                            ]
+                        },
+                        "errorDescription": {
+                            "$ref": "#/2026-04/Common.ErrorDescription"
                         }
                     },
                     "allOf": [
@@ -18171,12 +18232,78 @@
                             "if": {
                                 "properties": {
                                     "type": {
+                                        "enum": [
+                                            "command",
+                                            "completion",
+                                            "event",
+                                            "unsolicited"
+                                        ]
+                                    }
+                                }
+                            },
+                            "then": {
+                                "required": [
+                                    "name"
+                                ]
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "enum": [
+                                            "command",
+                                            "acknowledge",
+                                            "completion",
+                                            "event",
+                                            "unsolicited"
+                                        ]
+                                    }
+                                }
+                            },
+                            "then": {
+                                "required": [
+                                    "version"
+                                ]
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "const": "acknowledge"
+                                    }
+                                },
+                                "not": {
+                                    "required": [
+                                        "status"
+                                    ],
+                                    "properties": {
+                                        "status": {
+                                            "const": "invalidMessage"
+                                        }
+                                    }
+                                }
+                            },
+                            "then": {
+                                "required": [
+                                    "name",
+                                    "requestId"
+                                ],
+                                "properties": {
+                                    "requestId": {
+                                        "type": "integer"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
                                         "oneOf": [
                                             {
                                                 "const": "command"
-                                            },
-                                            {
-                                                "const": "acknowledge"
                                             },
                                             {
                                                 "const": "completion"
@@ -18194,9 +18321,7 @@
                                 ],
                                 "properties": {
                                     "requestId": {
-                                        "type": "integer",
-                                        "minimum": 1,
-                                        "maximum": 4294967295
+                                        "type": "integer"
                                     }
                                 }
                             }
@@ -18205,17 +18330,80 @@
                             "if": {
                                 "properties": {
                                     "type": {
-                                        "const": "command"
+                                        "not": {
+                                            "const": "command"
+                                        }
                                     }
                                 }
                             },
                             "then": {
                                 "properties": {
-                                    "timeout": {
-                                        "type": "integer",
-                                        "default": 0,
-                                        "minimum": 0
+                                    "timeout": false
+                                }
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "not": {
+                                            "const": "acknowledge"
+                                        }
                                     }
+                                }
+                            },
+                            "then": {
+                                "properties": {
+                                    "status": false
+                                }
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "not": {
+                                            "const": "completion"
+                                        }
+                                    }
+                                }
+                            },
+                            "then": {
+                                "properties": {
+                                    "completionCode": false
+                                }
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "not": {
+                                            "enum": [
+                                                "acknowledge",
+                                                "completion"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "then": {
+                                "properties": {
+                                    "errorDescription": false
+                                }
+                            }
+                        },
+                        {
+                            "if": {
+                                "properties": {
+                                    "type": {
+                                        "const": "unsolicited"
+                                    }
+                                }
+                            },
+                            "then": {
+                                "properties": {
+                                    "requestId": false
                                 }
                             }
                         },
@@ -18226,27 +18414,26 @@
                                         "const": "acknowledge"
                                     }
                                 },
-                                "required": [
-                                    "status"
+                                "anyOf": [
+                                    {
+                                        "not": {
+                                            "required": [
+                                                "status"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "properties": {
+                                            "status": {
+                                                "const": null
+                                            }
+                                        }
+                                    }
                                 ]
                             },
                             "then": {
                                 "properties": {
-                                    "status": {
-                                        "type": [
-                                            "string",
-                                            "null"
-                                        ],
-                                        "enum": [
-                                            "invalidMessage",
-                                            "invalidRequestID",
-                                            "tooManyRequests"
-                                        ],
-                                        "default": null
-                                    },
-                                    "errorDescription": {
-                                        "$ref": "#/2026-04/Common.ErrorDescription"
-                                    }
+                                    "errorDescription": false
                                 }
                             }
                         },
@@ -18256,49 +18443,21 @@
                                     "type": {
                                         "const": "completion"
                                     }
-                                }
-                            },
-                            "then": {
-                                "type": "object",
-                                "properties": {
-                                    "completionCode": {
-                                        "type": [
-                                            "string",
-                                            "null"
-                                        ],
-                                        "default": null,
-                                        "enum": [
-                                            "commandErrorCode",
-                                            "canceled",
-                                            "deviceNotReady",
-                                            "hardwareError",
-                                            "internalError",
-                                            "invalidCommand",
-                                            "timeOut",
-                                            "unsupportedCommand",
-                                            "invalidData",
-                                            "userError",
-                                            "unsupportedData",
-                                            "fraudAttempt",
-                                            "sequenceError",
-                                            "authorizationRequired",
-                                            "noCommandNonce",
-                                            "invalidToken",
-                                            "invalidTokenNonce",
-                                            "invalidTokenHMAC",
-                                            "invalidTokenFormat",
-                                            "invalidTokenKeyNoValue",
-                                            "notEnoughSpace"
-                                        ]
-                                    }
                                 },
-                                "if": {
-                                    "required": [
-                                        "completionCode"
-                                    ],
-                                    "properties": {
-                                        "completionCode": {
-                                            "not": {
+                                "anyOf": [
+                                    {
+                                        "not": {
+                                            "required": [
+                                                "completionCode"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "required": [
+                                            "completionCode"
+                                        ],
+                                        "properties": {
+                                            "completionCode": {
                                                 "enum": [
                                                     "canceled",
                                                     "timeOut"
@@ -18306,13 +18465,11 @@
                                             }
                                         }
                                     }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "errorDescription": {
-                                            "$ref": "#/2026-04/Common.ErrorDescription"
-                                        }
-                                    }
+                                ]
+                            },
+                            "then": {
+                                "properties": {
+                                    "errorDescription": false
                                 }
                             }
                         }
