@@ -285,32 +285,6 @@
                                 "const": "command"
                             },
                             "name": {
-                                "const": "Common.PowerSaveControl"
-                            },
-                            "version": {
-                                "const": "2.0"
-                            }
-                        }
-                    }
-                }
-            },
-            "then": {
-                "properties": {
-                    "payload": {
-                        "$ref": "/messages#/Common.PowerSaveControlCommand/2.0"
-                    }
-                }
-            }
-        },
-        {
-            "if": {
-                "properties": {
-                    "header": {
-                        "properties": {
-                            "type": {
-                                "const": "command"
-                            },
-                            "name": {
                                 "const": "Common.SetTransactionState"
                             },
                             "version": {
@@ -2248,32 +2222,6 @@
                 "properties": {
                     "payload": {
                         "$ref": "/messages#/CashManagement.MediaDetectedEvent/2.0"
-                    }
-                }
-            }
-        },
-        {
-            "if": {
-                "properties": {
-                    "header": {
-                        "properties": {
-                            "type": {
-                                "const": "unsolicited"
-                            },
-                            "name": {
-                                "const": "CashManagement.ShutterStatusChangedEvent"
-                            },
-                            "version": {
-                                "const": "2.0"
-                            }
-                        }
-                    }
-                }
-            },
-            "then": {
-                "properties": {
-                    "payload": {
-                        "$ref": "/messages#/CashManagement.ShutterStatusChangedEvent/2.0"
                     }
                 }
             }
@@ -4614,32 +4562,6 @@
                 "properties": {
                     "payload": {
                         "$ref": "/messages#/Check.MediaDetectedEvent/2.0"
-                    }
-                }
-            }
-        },
-        {
-            "if": {
-                "properties": {
-                    "header": {
-                        "properties": {
-                            "type": {
-                                "const": "unsolicited"
-                            },
-                            "name": {
-                                "const": "Check.ShutterStatusChangedEvent"
-                            },
-                            "version": {
-                                "const": "3.0"
-                            }
-                        }
-                    }
-                }
-            },
-            "then": {
-                "properties": {
-                    "payload": {
-                        "$ref": "/messages#/Check.ShutterStatusChangedEvent/3.0"
                     }
                 }
             }
@@ -9489,58 +9411,6 @@
                                 "const": "command"
                             },
                             "name": {
-                                "const": "Auxiliaries.Register"
-                            },
-                            "version": {
-                                "const": "2.0"
-                            }
-                        }
-                    }
-                }
-            },
-            "then": {
-                "properties": {
-                    "payload": {
-                        "$ref": "/messages#/Auxiliaries.RegisterCommand/2.0"
-                    }
-                }
-            }
-        },
-        {
-            "if": {
-                "properties": {
-                    "header": {
-                        "properties": {
-                            "type": {
-                                "const": "completion"
-                            },
-                            "name": {
-                                "const": "Auxiliaries.Register"
-                            },
-                            "version": {
-                                "const": "2.0"
-                            }
-                        }
-                    }
-                }
-            },
-            "then": {
-                "properties": {
-                    "payload": {
-                        "$ref": "/messages#/Auxiliaries.RegisterCompletion/2.0"
-                    }
-                }
-            }
-        },
-        {
-            "if": {
-                "properties": {
-                    "header": {
-                        "properties": {
-                            "type": {
-                                "const": "command"
-                            },
-                            "name": {
                                 "const": "Auxiliaries.SetAuxiliaries"
                             },
                             "version": {
@@ -10692,20 +10562,6 @@
                             "enum": [
                                 "noMatchingRequestIDs"
                             ]
-                        }
-                    }
-                }
-            },
-            "Common.PowerSaveControlCommand": {
-                "2.0": {
-                    "type": "object",
-                    "required": [
-                        "maxPowerSaveRecoveryTime"
-                    ],
-                    "properties": {
-                        "maxPowerSaveRecoveryTime": {
-                            "type": "integer",
-                            "minimum": 0
                         }
                     }
                 }
@@ -12100,11 +11956,6 @@
                     "$ref": "/schemas#/2023-02/CashManagement.ItemTarget"
                 }
             },
-            "CashManagement.ShutterStatusChangedEvent": {
-                "2.0": {
-                    "$ref": "/schemas#/2023-02/CashManagement.ShutterStatusChanged"
-                }
-            },
             "CashDispenser.GetMixTypesCompletion": {
                 "2.0": {
                     "type": "object",
@@ -13384,11 +13235,6 @@
             "Check.MediaDetectedEvent": {
                 "2.0": {
                     "$ref": "/schemas#/2023-02/Check.MediaDetected"
-                }
-            },
-            "Check.ShutterStatusChangedEvent": {
-                "3.0": {
-                    "$ref": "/schemas#/2023-02/Check.ShutterStatus"
                 }
             },
             "MixedMedia.SetModeCommand": {
@@ -17651,29 +17497,6 @@
                     "$ref": "/schemas#/2023-02/Auxiliaries.AutoStartupTime"
                 }
             },
-            "Auxiliaries.RegisterCommand": {
-                "2.0": {
-                    "type": "object",
-                    "$ref": "/schemas#/2023-02/Auxiliaries.Register"
-                }
-            },
-            "Auxiliaries.RegisterCompletion": {
-                "2.0": {
-                    "type": "object",
-                    "properties": {
-                        "errorCode": {
-                            "type": [
-                                "string",
-                                "null"
-                            ],
-                            "default": null,
-                            "enum": [
-                                "invalidAuxiliary"
-                            ]
-                        }
-                    }
-                }
-            },
             "Auxiliaries.SetAuxiliariesCommand": {
                 "2.0": {
                     "type": "object",
@@ -18617,10 +18440,6 @@
                         "devicePosition": {
                             "$ref": "#/2023-02/Common.PositionStatus"
                         },
-                        "powerSaveRecoveryTime": {
-                            "deprecated": true,
-                            "$ref": "#/2023-02/Common.PowerSaveRecoveryTime"
-                        },
                         "antiFraudModule": {
                             "$ref": "#/2023-02/Common.AntiFraudModule"
                         },
@@ -18646,14 +18465,6 @@
                         "unknown"
                     ],
                     "default": null
-                },
-                "Common.PowerSaveRecoveryTime": {
-                    "type": [
-                        "integer",
-                        "null"
-                    ],
-                    "default": null,
-                    "minimum": 0
                 },
                 "Common.AntiFraudModule": {
                     "type": [
@@ -21249,11 +21060,6 @@
                                 "$ref": "#/2023-02/Common.DeviceInformation"
                             }
                         },
-                        "powerSaveControl": {
-                            "deprecated": true,
-                            "type": "boolean",
-                            "default": false
-                        },
                         "antiFraudModule": {
                             "type": "boolean",
                             "default": false
@@ -21995,11 +21801,6 @@
                                     "type": "boolean",
                                     "default": false
                                 },
-                                "billCassette": {
-                                    "type": "boolean",
-                                    "default": false,
-                                    "deprecated": true
-                                },
                                 "cashIn": {
                                     "type": "boolean",
                                     "default": false
@@ -22029,11 +21830,6 @@
                                     "type": "boolean",
                                     "default": false
                                 },
-                                "billCassette": {
-                                    "type": "boolean",
-                                    "default": false,
-                                    "deprecated": true
-                                },
                                 "cashIn": {
                                     "type": "boolean",
                                     "default": false
@@ -22062,11 +21858,6 @@
                                 "reject": {
                                     "type": "boolean",
                                     "default": false
-                                },
-                                "billCassette": {
-                                    "type": "boolean",
-                                    "default": false,
-                                    "deprecated": true
                                 },
                                 "cashIn": {
                                     "type": "boolean",
@@ -22196,11 +21987,6 @@
                                 "stacker": {
                                     "type": "boolean",
                                     "default": false
-                                },
-                                "billCassettes": {
-                                    "type": "boolean",
-                                    "default": false,
-                                    "deprecated": true
                                 },
                                 "cashIn": {
                                     "type": "boolean",
@@ -27994,30 +27780,6 @@
                         }
                     }
                 },
-                "CashManagement.ShutterStatusChanged": {
-                    "type": "object",
-                    "required": [
-                        "shutter",
-                        "position"
-                    ],
-                    "properties": {
-                        "position": {
-                            "$ref": "#/2023-02/CashManagement.Position"
-                        },
-                        "shutter": {
-                            "$ref": "#/2023-02/CashManagement.Shutter"
-                        }
-                    }
-                },
-                "CashManagement.Shutter": {
-                    "type": "string",
-                    "enum": [
-                        "closed",
-                        "open",
-                        "jammed",
-                        "unknown"
-                    ]
-                },
                 "CashDispenser.Mixes": {
                     "type": "object",
                     "properties": {
@@ -29775,20 +29537,6 @@
                         "position": {
                             "type": "string",
                             "pattern": "^device$|^position$|^jammed$|^customer$|^unknown$|^unit[0-9A-Za-z]+$"
-                        }
-                    }
-                },
-                "Check.ShutterStatus": {
-                    "type": "object",
-                    "required": [
-                        "position"
-                    ],
-                    "properties": {
-                        "position": {
-                            "$ref": "#/2023-02/Check.Position"
-                        },
-                        "shutter": {
-                            "$ref": "#/2023-02/Check.ShutterState"
                         }
                     }
                 },
@@ -32223,122 +31971,6 @@
                             "maximum": 59
                         }
                     }
-                },
-                "Auxiliaries.Register": {
-                    "type": "object",
-                    "minProperties": 1,
-                    "properties": {
-                        "operatorSwitch": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "tamperSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "internalTamperSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "seismicSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "heatSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "proximitySensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "ambientLightSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "enhancedAudioSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "bootSwitchSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "consumerDisplaySensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "operatorCallButtonSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "handsetSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "headsetMicrophoneSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "fasciaMicrophoneSensor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "cabinetDoor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "safeDoor": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "vandalShield": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "cabinetFront": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "cabinetRear": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "cabinetRight": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "cabinetLeft": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "openCloseIndicator": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "audioIndicator": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "heatingIndicator": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "consumerDisplayBacklight": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "signageDisplay": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "volume": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "ups": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "audibleAlarm": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "enhancedAudioControl": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "enhancedMicrophoneControl": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        },
-                        "microphoneVolume": {
-                            "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                        }
-                    },
-                    "additionalProperties": {
-                        "$ref": "#/2023-02/Auxiliaries.changeStateEnum"
-                    }
-                },
-                "Auxiliaries.changeStateEnum": {
-                    "type": [
-                        "string",
-                        "null"
-                    ],
-                    "default": null,
-                    "enum": [
-                        "register",
-                        "deregister"
-                    ]
                 },
                 "Auxiliaries.SetAuxiliaries": {
                     "type": "object",
