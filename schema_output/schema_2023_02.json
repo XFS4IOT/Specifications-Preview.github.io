@@ -158,7 +158,7 @@
                                 "const": "Common.SetVersions"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -167,7 +167,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.SetVersionsCommand/2.0"
+                        "$ref": "/messages#/Common.SetVersionsCommand/3.0"
                     }
                 }
             }
@@ -184,7 +184,7 @@
                                 "const": "Common.Status"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -193,7 +193,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.StatusCompletion/3.0"
+                        "$ref": "/messages#/Common.StatusCompletion/4.0"
                     }
                 }
             }
@@ -210,7 +210,7 @@
                                 "const": "Common.Capabilities"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -219,7 +219,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.CapabilitiesCompletion/3.0"
+                        "$ref": "/messages#/Common.CapabilitiesCompletion/4.0"
                     }
                 }
             }
@@ -236,7 +236,7 @@
                                 "const": "Common.Cancel"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -245,7 +245,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.CancelCommand/2.0"
+                        "$ref": "/messages#/Common.CancelCommand/3.0"
                     }
                 }
             }
@@ -262,7 +262,7 @@
                                 "const": "Common.Cancel"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -271,7 +271,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.CancelCommandCompletion/2.0"
+                        "$ref": "/messages#/Common.CancelCommandCompletion/3.0"
                     }
                 }
             }
@@ -626,7 +626,7 @@
                                 "const": "Common.StatusChangedEvent"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -635,7 +635,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Common.StatusChangedEvent/3.0"
+                        "$ref": "/messages#/Common.StatusChangedEvent/4.0"
                     }
                 }
             }
@@ -782,7 +782,7 @@
                                 "const": "CardReader.ReadRawData"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -791,7 +791,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.ReadRawDataCommand/2.0"
+                        "$ref": "/messages#/CardReader.ReadRawDataCommand/3.0"
                     }
                 }
             }
@@ -938,7 +938,7 @@
                                 "const": "CardReader.WriteRawData"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -947,7 +947,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.WriteRawDataCommand/3.0"
+                        "$ref": "/messages#/CardReader.WriteRawDataCommand/4.0"
                     }
                 }
             }
@@ -964,7 +964,7 @@
                                 "const": "CardReader.WriteRawData"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -973,7 +973,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.WriteRawDataCompletion/2.0"
+                        "$ref": "/messages#/CardReader.WriteRawDataCompletion/4.0"
                     }
                 }
             }
@@ -1068,7 +1068,7 @@
                                 "const": "CardReader.SetKey"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1077,7 +1077,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.SetKeyCompletion/2.0"
+                        "$ref": "/messages#/CardReader.SetKeyCompletion/3.0"
                     }
                 }
             }
@@ -1198,7 +1198,7 @@
                                 "const": "CardReader.ChipPower"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1207,7 +1207,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.ChipPowerCommand/2.0"
+                        "$ref": "/messages#/CardReader.ChipPowerCommand/3.0"
                     }
                 }
             }
@@ -1276,7 +1276,7 @@
                                 "const": "CardReader.EMVClessConfigure"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1285,7 +1285,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CardReader.EMVClessConfigureCompletion/2.0"
+                        "$ref": "/messages#/CardReader.EMVClessConfigureCompletion/3.0"
                     }
                 }
             }
@@ -1640,7 +1640,7 @@
                                 "const": "CashManagement.GetItemInfo"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1649,7 +1649,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.GetItemInfoCommand/2.0"
+                        "$ref": "/messages#/CashManagement.GetItemInfoCommand/3.0"
                     }
                 }
             }
@@ -1848,7 +1848,7 @@
                                 "const": "CashManagement.Retract"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1857,7 +1857,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.RetractCommand/2.0"
+                        "$ref": "/messages#/CashManagement.RetractCommand/3.0"
                     }
                 }
             }
@@ -1874,7 +1874,7 @@
                                 "const": "CashManagement.Retract"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -1883,7 +1883,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.RetractCompletion/2.0"
+                        "$ref": "/messages#/CashManagement.RetractCompletion/3.0"
                     }
                 }
             }
@@ -1900,7 +1900,7 @@
                                 "const": "Storage.StorageErrorEvent"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "2.2"
                             }
                         }
                     }
@@ -1909,7 +1909,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.StorageErrorEvent/2.1"
+                        "$ref": "/messages#/Storage.StorageErrorEvent/2.2"
                     }
                 }
             }
@@ -2004,7 +2004,7 @@
                                 "const": "CashManagement.Reset"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -2013,7 +2013,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.ResetCommand/2.0"
+                        "$ref": "/messages#/CashManagement.ResetCommand/3.0"
                     }
                 }
             }
@@ -2030,7 +2030,7 @@
                                 "const": "CashManagement.Reset"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -2039,7 +2039,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.ResetCompletion/2.0"
+                        "$ref": "/messages#/CashManagement.ResetCompletion/3.0"
                     }
                 }
             }
@@ -2316,7 +2316,7 @@
                                 "const": "CashDispenser.GetPresentStatus"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -2325,7 +2325,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashDispenser.GetPresentStatusCommand/2.0"
+                        "$ref": "/messages#/CashDispenser.GetPresentStatusCommand/3.0"
                     }
                 }
             }
@@ -2836,7 +2836,7 @@
                                 "const": "CashAcceptor.GetCashInStatus"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -2845,7 +2845,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashAcceptor.GetCashInStatusCommand/2.1"
+                        "$ref": "/messages#/CashAcceptor.GetCashInStatusCommand/3.0"
                     }
                 }
             }
@@ -2862,7 +2862,7 @@
                                 "const": "CashAcceptor.GetCashInStatus"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -2871,7 +2871,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashAcceptor.GetCashInStatusCompletion/2.0"
+                        "$ref": "/messages#/CashAcceptor.GetCashInStatusCompletion/3.0"
                     }
                 }
             }
@@ -3200,7 +3200,7 @@
                                 "const": "CashAcceptor.CashInEnd"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -3209,7 +3209,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashAcceptor.CashInEndCompletion/2.0"
+                        "$ref": "/messages#/CashAcceptor.CashInEndCompletion/3.0"
                     }
                 }
             }
@@ -3226,7 +3226,7 @@
                                 "const": "CashAcceptor.CashInRollback"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -3235,7 +3235,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashAcceptor.CashInRollbackCompletion/2.0"
+                        "$ref": "/messages#/CashAcceptor.CashInRollbackCompletion/3.0"
                     }
                 }
             }
@@ -3408,7 +3408,7 @@
                                 "const": "CashAcceptor.CompareSignature"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -3417,7 +3417,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashAcceptor.CompareSignatureCompletion/2.0"
+                        "$ref": "/messages#/CashAcceptor.CompareSignatureCompletion/3.0"
                     }
                 }
             }
@@ -3798,7 +3798,7 @@
                                 "const": "Check.GetTransactionStatus"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -3807,7 +3807,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.GetTransactionStatusCommand/3.0"
+                        "$ref": "/messages#/Check.GetTransactionStatusCommand/4.0"
                     }
                 }
             }
@@ -3824,7 +3824,7 @@
                                 "const": "Check.GetTransactionStatus"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -3833,7 +3833,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.GetTransactionStatusCompletion/3.0"
+                        "$ref": "/messages#/Check.GetTransactionStatusCompletion/4.0"
                     }
                 }
             }
@@ -3980,7 +3980,7 @@
                                 "const": "Check.MediaDataEvent"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -3989,7 +3989,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.MediaDataEvent/3.0"
+                        "$ref": "/messages#/Check.MediaDataEvent/4.0"
                     }
                 }
             }
@@ -4032,7 +4032,7 @@
                                 "const": "Check.MediaInEnd"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4041,7 +4041,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.MediaInEndCompletion/2.1"
+                        "$ref": "/messages#/Check.MediaInEndCompletion/3.0"
                     }
                 }
             }
@@ -4084,7 +4084,7 @@
                                 "const": "Check.MediaInRollback"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4093,7 +4093,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.MediaInRollbackCompletion/2.1"
+                        "$ref": "/messages#/Check.MediaInRollbackCompletion/3.0"
                     }
                 }
             }
@@ -4110,7 +4110,7 @@
                                 "const": "Check.ReadImage"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -4119,7 +4119,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.ReadImageCommand/2.0"
+                        "$ref": "/messages#/Check.ReadImageCommand/4.0"
                     }
                 }
             }
@@ -4136,7 +4136,7 @@
                                 "const": "Check.ReadImage"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -4145,7 +4145,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.ReadImageCompletion/3.0"
+                        "$ref": "/messages#/Check.ReadImageCompletion/4.0"
                     }
                 }
             }
@@ -4214,7 +4214,7 @@
                                 "const": "Check.RetractMedia"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4223,7 +4223,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Check.RetractMediaCommand/2.0"
+                        "$ref": "/messages#/Check.RetractMediaCommand/3.0"
                     }
                 }
             }
@@ -4708,7 +4708,7 @@
                                 "const": "KeyManagement.Initialization"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4717,7 +4717,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.InitializationCompletion/2.0"
+                        "$ref": "/messages#/KeyManagement.InitializationCompletion/3.0"
                     }
                 }
             }
@@ -4812,7 +4812,7 @@
                                 "const": "KeyManagement.DeleteKey"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4821,7 +4821,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.DeleteKeyCompletion/2.0"
+                        "$ref": "/messages#/KeyManagement.DeleteKeyCompletion/3.0"
                     }
                 }
             }
@@ -4838,7 +4838,7 @@
                                 "const": "KeyManagement.ExportRSAIssuerSignedItem"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4847,7 +4847,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.ExportRSAIssuerSignedItemCommand/2.0"
+                        "$ref": "/messages#/KeyManagement.ExportRSAIssuerSignedItemCommand/3.0"
                     }
                 }
             }
@@ -4942,7 +4942,7 @@
                                 "const": "KeyManagement.ExportRSADeviceSignedItem"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -4951,7 +4951,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.ExportRSADeviceSignedItemCommand/2.0"
+                        "$ref": "/messages#/KeyManagement.ExportRSADeviceSignedItemCommand/3.0"
                     }
                 }
             }
@@ -4994,7 +4994,7 @@
                                 "const": "KeyManagement.GetCertificate"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5003,7 +5003,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.GetCertificateCommand/2.0"
+                        "$ref": "/messages#/KeyManagement.GetCertificateCommand/3.0"
                     }
                 }
             }
@@ -5124,7 +5124,7 @@
                                 "const": "KeyManagement.GenerateKCV"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5133,7 +5133,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.GenerateKCVCommand/2.0"
+                        "$ref": "/messages#/KeyManagement.GenerateKCVCommand/3.0"
                     }
                 }
             }
@@ -5228,7 +5228,7 @@
                                 "const": "KeyManagement.StartAuthenticate"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5237,7 +5237,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.StartAuthenticateCommand/2.0"
+                        "$ref": "/messages#/KeyManagement.StartAuthenticateCommand/3.0"
                     }
                 }
             }
@@ -5358,7 +5358,7 @@
                                 "const": "KeyManagement.ImportEmvPublicKey"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5367,7 +5367,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/KeyManagement.ImportEmvPublicKeyCompletion/2.0"
+                        "$ref": "/messages#/KeyManagement.ImportEmvPublicKeyCompletion/3.0"
                     }
                 }
             }
@@ -5566,7 +5566,7 @@
                                 "const": "Crypto.GenerateAuthentication"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "3.1"
                             }
                         }
                     }
@@ -5575,7 +5575,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Crypto.GenerateAuthenticationCommand/3.0"
+                        "$ref": "/messages#/Crypto.GenerateAuthenticationCommand/3.1"
                     }
                 }
             }
@@ -5644,7 +5644,7 @@
                                 "const": "Crypto.VerifyAuthentication"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5653,7 +5653,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Crypto.VerifyAuthenticationCompletion/2.0"
+                        "$ref": "/messages#/Crypto.VerifyAuthenticationCompletion/3.0"
                     }
                 }
             }
@@ -5722,7 +5722,7 @@
                                 "const": "Keyboard.GetLayout"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -5731,7 +5731,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.GetLayoutCommand/2.0"
+                        "$ref": "/messages#/Keyboard.GetLayoutCommand/4.0"
                     }
                 }
             }
@@ -5748,7 +5748,7 @@
                                 "const": "Keyboard.GetLayout"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -5757,7 +5757,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.GetLayoutCompletion/3.0"
+                        "$ref": "/messages#/Keyboard.GetLayoutCompletion/4.0"
                     }
                 }
             }
@@ -5774,7 +5774,7 @@
                                 "const": "Keyboard.PinEntry"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5783,7 +5783,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.PinEntryCommand/2.0"
+                        "$ref": "/messages#/Keyboard.PinEntryCommand/3.0"
                     }
                 }
             }
@@ -5800,7 +5800,7 @@
                                 "const": "Keyboard.PinEntry"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5809,7 +5809,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.PinEntryCompletion/2.0"
+                        "$ref": "/messages#/Keyboard.PinEntryCompletion/3.0"
                     }
                 }
             }
@@ -5826,7 +5826,7 @@
                                 "const": "Keyboard.KeyEvent"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5835,7 +5835,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.KeyEvent/2.0"
+                        "$ref": "/messages#/Keyboard.KeyEvent/3.0"
                     }
                 }
             }
@@ -5904,7 +5904,7 @@
                                 "const": "Keyboard.LayoutEvent"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -5913,7 +5913,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.LayoutEvent/3.0"
+                        "$ref": "/messages#/Keyboard.LayoutEvent/4.0"
                     }
                 }
             }
@@ -5930,7 +5930,7 @@
                                 "const": "Keyboard.DataEntry"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5939,7 +5939,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.DataEntryCommand/2.0"
+                        "$ref": "/messages#/Keyboard.DataEntryCommand/3.0"
                     }
                 }
             }
@@ -5956,7 +5956,7 @@
                                 "const": "Keyboard.DataEntry"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -5965,7 +5965,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.DataEntryCompletion/2.0"
+                        "$ref": "/messages#/Keyboard.DataEntryCompletion/3.0"
                     }
                 }
             }
@@ -5982,7 +5982,7 @@
                                 "const": "Keyboard.SecureKeyEntry"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -5991,7 +5991,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.SecureKeyEntryCommand/2.1"
+                        "$ref": "/messages#/Keyboard.SecureKeyEntryCommand/4.0"
                     }
                 }
             }
@@ -6008,7 +6008,7 @@
                                 "const": "Keyboard.SecureKeyEntry"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -6017,7 +6017,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.SecureKeyEntryCompletion/3.0"
+                        "$ref": "/messages#/Keyboard.SecureKeyEntryCompletion/4.0"
                     }
                 }
             }
@@ -6060,7 +6060,7 @@
                                 "const": "Keyboard.DefineLayout"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -6069,7 +6069,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.DefineLayoutCommand/3.0"
+                        "$ref": "/messages#/Keyboard.DefineLayoutCommand/4.0"
                     }
                 }
             }
@@ -6086,7 +6086,7 @@
                                 "const": "Keyboard.DefineLayout"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -6095,7 +6095,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Keyboard.DefineLayoutCompletion/2.0"
+                        "$ref": "/messages#/Keyboard.DefineLayoutCompletion/4.0"
                     }
                 }
             }
@@ -6216,7 +6216,7 @@
                                 "const": "PinPad.LocalVisa"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6225,7 +6225,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/PinPad.LocalVisaCompletion/2.0"
+                        "$ref": "/messages#/PinPad.LocalVisaCompletion/3.0"
                     }
                 }
             }
@@ -6372,7 +6372,7 @@
                                 "const": "PinPad.GetPinBlock"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6381,7 +6381,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/PinPad.GetPinBlockCommand/2.0"
+                        "$ref": "/messages#/PinPad.GetPinBlockCommand/3.0"
                     }
                 }
             }
@@ -6476,7 +6476,7 @@
                                 "const": "Printer.GetQueryForm"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6485,7 +6485,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Printer.GetQueryFormCommand/2.0"
+                        "$ref": "/messages#/Printer.GetQueryFormCommand/3.0"
                     }
                 }
             }
@@ -6580,7 +6580,7 @@
                                 "const": "Printer.GetQueryField"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6589,7 +6589,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Printer.GetQueryFieldCommand/2.0"
+                        "$ref": "/messages#/Printer.GetQueryFieldCommand/3.0"
                     }
                 }
             }
@@ -6658,7 +6658,7 @@
                                 "const": "Printer.ControlMedia"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6667,7 +6667,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Printer.ControlMediaCompletion/2.0"
+                        "$ref": "/messages#/Printer.ControlMediaCompletion/3.0"
                     }
                 }
             }
@@ -6970,7 +6970,7 @@
                                 "const": "Printer.PrintNative"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -6979,7 +6979,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Printer.PrintNativeCompletion/2.0"
+                        "$ref": "/messages#/Printer.PrintNativeCompletion/3.0"
                     }
                 }
             }
@@ -7178,7 +7178,7 @@
                                 "const": "Printer.Reset"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -7187,7 +7187,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Printer.ResetCompletion/2.0"
+                        "$ref": "/messages#/Printer.ResetCompletion/3.0"
                     }
                 }
             }
@@ -7776,7 +7776,7 @@
                                 "const": "TextTerminal.GetQueryForm"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -7785,7 +7785,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.GetQueryFormCommand/2.0"
+                        "$ref": "/messages#/TextTerminal.GetQueryFormCommand/4.0"
                     }
                 }
             }
@@ -7802,7 +7802,7 @@
                                 "const": "TextTerminal.GetQueryForm"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -7811,7 +7811,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.GetQueryFormCompletion/3.0"
+                        "$ref": "/messages#/TextTerminal.GetQueryFormCompletion/4.0"
                     }
                 }
             }
@@ -7828,7 +7828,7 @@
                                 "const": "TextTerminal.GetQueryField"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -7837,7 +7837,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.GetQueryFieldCommand/2.0"
+                        "$ref": "/messages#/TextTerminal.GetQueryFieldCommand/4.0"
                     }
                 }
             }
@@ -7854,7 +7854,7 @@
                                 "const": "TextTerminal.GetQueryField"
                             },
                             "version": {
-                                "const": "3.0"
+                                "const": "4.0"
                             }
                         }
                     }
@@ -7863,7 +7863,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.GetQueryFieldCompletion/3.0"
+                        "$ref": "/messages#/TextTerminal.GetQueryFieldCompletion/4.0"
                     }
                 }
             }
@@ -8348,7 +8348,7 @@
                                 "const": "TextTerminal.SetForm"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8357,7 +8357,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.SetFormCommand/2.0"
+                        "$ref": "/messages#/TextTerminal.SetFormCommand/3.0"
                     }
                 }
             }
@@ -8374,7 +8374,7 @@
                                 "const": "TextTerminal.SetForm"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8383,7 +8383,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/TextTerminal.SetFormCompletion/2.0"
+                        "$ref": "/messages#/TextTerminal.SetFormCompletion/3.0"
                     }
                 }
             }
@@ -8400,7 +8400,7 @@
                                 "const": "BarcodeReader.Read"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8409,7 +8409,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/BarcodeReader.ReadCommand/2.0"
+                        "$ref": "/messages#/BarcodeReader.ReadCommand/3.0"
                     }
                 }
             }
@@ -8478,7 +8478,7 @@
                                 "const": "Biometric.Read"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8487,7 +8487,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Biometric.ReadCommand/2.0"
+                        "$ref": "/messages#/Biometric.ReadCommand/3.0"
                     }
                 }
             }
@@ -8634,7 +8634,7 @@
                                 "const": "Biometric.Import"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8643,7 +8643,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Biometric.ImportCompletion/2.0"
+                        "$ref": "/messages#/Biometric.ImportCompletion/3.0"
                     }
                 }
             }
@@ -8660,7 +8660,7 @@
                                 "const": "Biometric.Match"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8669,7 +8669,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Biometric.MatchCommand/2.0"
+                        "$ref": "/messages#/Biometric.MatchCommand/3.0"
                     }
                 }
             }
@@ -8946,7 +8946,7 @@
                                 "const": "Camera.TakePicture"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -8955,7 +8955,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Camera.TakePictureCommand/2.0"
+                        "$ref": "/messages#/Camera.TakePictureCommand/3.0"
                     }
                 }
             }
@@ -9362,7 +9362,7 @@
                                 "const": "Lights.SetLight"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -9371,7 +9371,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Lights.SetLightCompletion/2.0"
+                        "$ref": "/messages#/Lights.SetLightCompletion/3.0"
                     }
                 }
             }
@@ -9856,7 +9856,7 @@
                                 "const": "Storage.GetStorage"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "2.2"
                             }
                         }
                     }
@@ -9865,7 +9865,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.GetStorageCompletion/2.1"
+                        "$ref": "/messages#/Storage.GetStorageCompletion/2.2"
                     }
                 }
             }
@@ -9882,7 +9882,7 @@
                                 "const": "Storage.SetStorage"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "2.2"
                             }
                         }
                     }
@@ -9891,7 +9891,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.SetStorageCommand/2.1"
+                        "$ref": "/messages#/Storage.SetStorageCommand/2.2"
                     }
                 }
             }
@@ -9986,7 +9986,7 @@
                                 "const": "Storage.CountsChangedEvent"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "2.1"
                             }
                         }
                     }
@@ -9995,7 +9995,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.CountsChangedEvent/2.0"
+                        "$ref": "/messages#/Storage.CountsChangedEvent/2.1"
                     }
                 }
             }
@@ -10012,7 +10012,7 @@
                                 "const": "Storage.StorageChangedEvent"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "2.2"
                             }
                         }
                     }
@@ -10021,7 +10021,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.StorageChangedEvent/2.1"
+                        "$ref": "/messages#/Storage.StorageChangedEvent/2.2"
                     }
                 }
             }
@@ -10038,7 +10038,7 @@
                                 "const": "Storage.StorageThresholdEvent"
                             },
                             "version": {
-                                "const": "2.1"
+                                "const": "2.2"
                             }
                         }
                     }
@@ -10047,7 +10047,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/Storage.StorageThresholdEvent/2.1"
+                        "$ref": "/messages#/Storage.StorageThresholdEvent/2.2"
                     }
                 }
             }
@@ -10272,7 +10272,7 @@
                                 "const": "VendorApplication.StartLocalApplication"
                             },
                             "version": {
-                                "const": "2.0"
+                                "const": "3.0"
                             }
                         }
                     }
@@ -10281,7 +10281,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/VendorApplication.StartLocalApplicationCommand/2.0"
+                        "$ref": "/messages#/VendorApplication.StartLocalApplicationCommand/3.0"
                     }
                 }
             }
@@ -10497,7 +10497,7 @@
                 }
             },
             "Common.SetVersionsCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "events"
@@ -10517,19 +10517,19 @@
                 }
             },
             "Common.StatusCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Common.StatusCompletionData"
                 }
             },
             "Common.CapabilitiesCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Common.Caps"
                 }
             },
             "Common.CancelCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "requestIds": {
@@ -10550,7 +10550,7 @@
                 }
             },
             "Common.CancelCommandCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -10755,7 +10755,7 @@
                 }
             },
             "Common.StatusChangedEvent": {
-                "3.0": {
+                "4.0": {
                     "$ref": "/schemas#/2023-02/Common.StatusChangedData"
                 }
             },
@@ -10866,7 +10866,7 @@
                 }
             },
             "CardReader.ReadRawDataCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "minProperties": 1,
                     "properties": {
@@ -11090,7 +11090,7 @@
                 }
             },
             "CardReader.WriteRawDataCommand": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "minProperties": 1,
                     "properties": {
@@ -11119,7 +11119,7 @@
                 }
             },
             "CardReader.WriteRawDataCompletion": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -11194,7 +11194,7 @@
                 }
             },
             "CardReader.SetKeyCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -11319,7 +11319,7 @@
                 }
             },
             "CardReader.ChipPowerCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "chipPower"
@@ -11454,7 +11454,7 @@
                 }
             },
             "CardReader.EMVClessConfigureCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -11660,7 +11660,7 @@
                 }
             },
             "CashManagement.GetItemInfoCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/CashManagement.GetItemInfo"
                 }
@@ -11752,7 +11752,7 @@
                 }
             },
             "CashManagement.RetractCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "location": {
@@ -11762,7 +11762,7 @@
                 }
             },
             "CashManagement.RetractCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -11794,7 +11794,7 @@
                 }
             },
             "Storage.StorageErrorEvent": {
-                "2.1": {
+                "2.2": {
                     "$ref": "/schemas#/2023-02/Storage.Error"
                 }
             },
@@ -11842,7 +11842,7 @@
                 }
             },
             "CashManagement.ResetCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "position": {
@@ -11852,7 +11852,7 @@
                 }
             },
             "CashManagement.ResetCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -12000,7 +12000,7 @@
                 }
             },
             "CashDispenser.GetPresentStatusCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "position": {
@@ -12324,7 +12324,7 @@
                 }
             },
             "CashAcceptor.GetCashInStatusCommand": {
-                "2.1": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "nonce": {
@@ -12339,7 +12339,7 @@
                 }
             },
             "CashAcceptor.GetCashInStatusCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/CashAcceptor.CashInStatus"
                 }
@@ -12475,7 +12475,7 @@
                 "2.0": {}
             },
             "CashAcceptor.CashInEndCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -12497,7 +12497,7 @@
                 }
             },
             "CashAcceptor.CashInRollbackCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -12615,7 +12615,7 @@
                 }
             },
             "CashAcceptor.CompareSignatureCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "allOf": [
                         {
@@ -12825,7 +12825,7 @@
                 }
             },
             "Check.GetTransactionStatusCommand": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "includeImage": {
@@ -12836,7 +12836,7 @@
                 }
             },
             "Check.GetTransactionStatusCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Check.TransStatus"
                 }
@@ -12890,7 +12890,7 @@
                 }
             },
             "Check.MediaDataEvent": {
-                "3.0": {
+                "4.0": {
                     "$ref": "/schemas#/2023-02/Check.MediaData"
                 }
             },
@@ -12900,7 +12900,7 @@
                 }
             },
             "Check.MediaInEndCompletion": {
-                "2.1": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -12931,7 +12931,7 @@
                 }
             },
             "Check.MediaInRollbackCompletion": {
-                "2.1": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -12955,13 +12955,13 @@
                 }
             },
             "Check.ReadImageCommand": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Check.ReadImage"
                 }
             },
             "Check.ReadImageCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -13011,7 +13011,7 @@
                 }
             },
             "Check.RetractMediaCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Check.RetractMedia"
                 }
@@ -13308,7 +13308,7 @@
                 }
             },
             "KeyManagement.InitializationCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -13567,7 +13567,7 @@
                 }
             },
             "KeyManagement.DeleteKeyCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -13591,7 +13591,7 @@
                 }
             },
             "KeyManagement.ExportRSAIssuerSignedItemCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "exportItemType": {
@@ -13693,7 +13693,7 @@
                 }
             },
             "KeyManagement.ExportRSADeviceSignedItemCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "name",
@@ -13744,7 +13744,7 @@
                 }
             },
             "KeyManagement.GetCertificateCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "getCertificate"
@@ -13839,7 +13839,7 @@
                 }
             },
             "KeyManagement.GenerateKCVCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "key",
@@ -13947,7 +13947,7 @@
                 }
             },
             "KeyManagement.StartAuthenticateCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "command"
@@ -14086,7 +14086,7 @@
                 }
             },
             "KeyManagement.ImportEmvPublicKeyCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "allOf": [
                         {
@@ -14273,7 +14273,7 @@
                 }
             },
             "Crypto.GenerateAuthenticationCommand": {
-                "3.0": {
+                "3.1": {
                     "type": "object",
                     "required": [
                         "key",
@@ -14430,7 +14430,7 @@
                 }
             },
             "Crypto.VerifyAuthenticationCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14498,7 +14498,7 @@
                 }
             },
             "Keyboard.GetLayoutCommand": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "entryMode": {
@@ -14517,7 +14517,7 @@
                 }
             },
             "Keyboard.GetLayoutCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14537,7 +14537,7 @@
                 }
             },
             "Keyboard.PinEntryCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "minLen",
@@ -14570,7 +14570,7 @@
                 }
             },
             "Keyboard.PinEntryCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14602,7 +14602,7 @@
                 }
             },
             "Keyboard.KeyEvent": {
-                "2.0": {
+                "3.0": {
                     "$ref": "/schemas#/2023-02/Keyboard.KeyPressed"
                 }
             },
@@ -14613,12 +14613,12 @@
                 "2.0": {}
             },
             "Keyboard.LayoutEvent": {
-                "3.0": {
+                "4.0": {
                     "$ref": "/schemas#/2023-02/Keyboard.Layout"
                 }
             },
             "Keyboard.DataEntryCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "activeKeys"
@@ -14640,7 +14640,7 @@
                 }
             },
             "Keyboard.DataEntryCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14672,7 +14672,7 @@
                 }
             },
             "Keyboard.SecureKeyEntryCommand": {
-                "2.1": {
+                "4.0": {
                     "type": "object",
                     "required": [
                         "keyLen",
@@ -14719,7 +14719,7 @@
                 }
             },
             "Keyboard.SecureKeyEntryCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14780,7 +14780,7 @@
                 }
             },
             "Keyboard.DefineLayoutCommand": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "required": [
                         "layout"
@@ -14793,7 +14793,7 @@
                 }
             },
             "Keyboard.DefineLayoutCompletion": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -14972,7 +14972,7 @@
                 }
             },
             "PinPad.LocalVisaCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -15112,7 +15112,7 @@
                 }
             },
             "PinPad.GetPinBlockCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/PinPad.PinBlock"
                 }
@@ -15182,7 +15182,7 @@
                 }
             },
             "Printer.GetQueryFormCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "formName"
@@ -15258,7 +15258,7 @@
                 }
             },
             "Printer.GetQueryFieldCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "formName"
@@ -15320,7 +15320,7 @@
                 }
             },
             "Printer.ControlMediaCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -15603,7 +15603,7 @@
                 }
             },
             "Printer.PrintNativeCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -15848,7 +15848,7 @@
                 }
             },
             "Printer.ResetCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -16255,7 +16255,7 @@
                 }
             },
             "TextTerminal.GetQueryFormCommand": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "required": [
                         "formName"
@@ -16268,7 +16268,7 @@
                 }
             },
             "TextTerminal.GetQueryFormCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -16293,7 +16293,7 @@
                 }
             },
             "TextTerminal.GetQueryFieldCommand": {
-                "2.0": {
+                "4.0": {
                     "type": "object",
                     "required": [
                         "formName"
@@ -16313,7 +16313,7 @@
                 }
             },
             "TextTerminal.GetQueryFieldCompletion": {
-                "3.0": {
+                "4.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -16764,7 +16764,7 @@
                 }
             },
             "TextTerminal.SetFormCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "name"
@@ -16785,7 +16785,7 @@
                 }
             },
             "TextTerminal.SetFormCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -16803,7 +16803,7 @@
                 }
             },
             "BarcodeReader.ReadCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "symbologies": {
@@ -16942,7 +16942,7 @@
                 }
             },
             "Biometric.ReadCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "numCaptures",
@@ -17030,7 +17030,7 @@
                 }
             },
             "Biometric.ImportCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -17053,7 +17053,7 @@
                 }
             },
             "Biometric.MatchCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Biometric.Match"
                 }
@@ -17187,7 +17187,7 @@
                 "2.0": {}
             },
             "Camera.TakePictureCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "required": [
                         "camera"
@@ -17474,7 +17474,7 @@
                 }
             },
             "Lights.SetLightCompletion": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "errorCode": {
@@ -17755,13 +17755,13 @@
                 }
             },
             "Storage.GetStorageCompletion": {
-                "2.1": {
+                "2.2": {
                     "type": "object",
                     "$ref": "/schemas#/2023-02/Storage.Storage"
                 }
             },
             "Storage.SetStorageCommand": {
-                "2.1": {
+                "2.2": {
                     "type": "object",
                     "required": [
                         "storage"
@@ -17826,17 +17826,17 @@
                 }
             },
             "Storage.CountsChangedEvent": {
-                "2.0": {
+                "2.1": {
                     "$ref": "/schemas#/2023-02/Storage.StorageUnits"
                 }
             },
             "Storage.StorageChangedEvent": {
-                "2.1": {
+                "2.2": {
                     "$ref": "/schemas#/2023-02/Storage.SingleStorageUnit"
                 }
             },
             "Storage.StorageThresholdEvent": {
-                "2.1": {
+                "2.2": {
                     "$ref": "/schemas#/2023-02/Storage.SingleStorageUnit"
                 }
             },
@@ -17906,7 +17906,7 @@
                 }
             },
             "VendorApplication.StartLocalApplicationCommand": {
-                "2.0": {
+                "3.0": {
                     "type": "object",
                     "properties": {
                         "accessLevel": {
