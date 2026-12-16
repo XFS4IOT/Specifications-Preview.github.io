@@ -4108,7 +4108,7 @@
       
       
       <li class="navigation_list_item">
-        <a class="navigation_list_item_link" href="#mixedmedia">10 - Mixed Media Inteface</a>
+        <a class="navigation_list_item_link" href="#mixedmedia">10 - Mixed Media Interface</a>
         <ul class="navigation_list">
 
           
@@ -11449,7 +11449,7 @@
       
       
       <li class="navigation_list_item">
-        <a class="navigation_list_item_link" href="#mixedmedia">10 - Mixed Media Inteface</a>
+        <a class="navigation_list_item_link" href="#mixedmedia">10 - Mixed Media Interface</a>
         <ul class="navigation_list">
 
           
@@ -20661,12 +20661,12 @@ Printer interface is not supported.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.status.completion.description.printer.media"></a><p>printer/media</p><p><p>Specifies the state of the print media (i.e. receipt, statement, passbook, etc.) as one of the following
+</td></tr><tr><td><a id="common.status.completion.description.printer.media"></a><p>printer/media</p><p><p>Specifies the state of the print media (i.e., receipt, statement, passbook, etc.) as one of the following
 values. This property will be null in <a href="#common.status">Common.Status</a> for journal printers or if the
 capability to report the state of the print media is not supported by the device:</p>
 <ul>
 <li><code>unknown</code> - The state of the print media cannot be determined with the device in its current state.</li>
-<li><code>present</code> - Media is in the print position, on the stacker or on the transport (i.e. a passbook in the
+<li><code>present</code> - Media is in the print position, on the stacker or on the transport (i.e., a passbook in the
 parking station is not considered to be present). On devices with continuous paper supplies, this value is
 set when paper is under the print head. On devices with no supply or individual sheet supplies, this value
 is set when paper/media is successfully inserted/loaded.</li>
@@ -20714,7 +20714,7 @@ Default: null
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.status.completion.description.printer.paper.vendorspecificpapersupply"></a><p>printer/paper/vendorSpecificPaperSupply (example name)</p><p><p>The state of the additional vendor specific paper supplies. See paper for valid values.</p>
+</td></tr><tr><td><a id="common.status.completion.description.printer.paper.vendorspecificpapersupply"></a><p>printer/paper/vendorSpecificPaperSupply (example name)</p><p><p>The state of the additional vendor-specific paper supplies. See paper for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
@@ -20797,7 +20797,7 @@ Default: null
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.status.completion.description.printer.papertype.exampleproperty1"></a><p>printer/paperType/exampleProperty1 (example name)</p><p><p>The additional vendor specific paper types. See paperType for valid values.</p>
+</td></tr><tr><td><a id="common.status.completion.description.printer.papertype.exampleproperty1"></a><p>printer/paperType/exampleProperty1 (example name)</p><p><p>The additional vendor-specific paper types. See paperType for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
@@ -20904,7 +20904,7 @@ See media for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.status.completion.description.camera.media.cameraexit02"></a><p>camera/media/cameraExit02 (example name)</p><p><p>Allows vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.status.completion.description.camera.media.cameraexit02"></a><p>camera/media/cameraExit02 (example name)</p><p><p>Allows vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: string, null
 Name Pattern: ^camera[0-9A-Za-z]+$
 Default: null
@@ -20955,7 +20955,7 @@ Default: null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.status.completion.description.camera.pictures.cameraexit02"></a><p>camera/pictures/cameraExit02 (example name)</p><p><p>Allows vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.status.completion.description.camera.pictures.cameraexit02"></a><p>camera/pictures/cameraExit02 (example name)</p><p><p>Allows vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Name Pattern: ^camera[0-9A-Za-z]+$
@@ -23948,13 +23948,13 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.cashacceptor.positions.retractareas.itemcassette"></a><p>cashAcceptor/positions/retractAreas/itemCassette</p><p><p>Items may be retracted to item cassettes, i.e. cash-in and recycle storage units.</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.cashacceptor.positions.retractareas.itemcassette"></a><p>cashAcceptor/positions/retractAreas/itemCassette</p><p><p>Items may be retracted to item cassettes, i.e., cash-in and recycle storage units.</p>
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
 </td></tr><tr><td><a id="common.capabilities.completion.description.cashacceptor.positions.presentcontrol"></a><p>cashAcceptor/positions/presentControl</p><p><p>Specifies how the presenting of media items is controlled.</p>
 <p>If true then the <a href="#cashacceptor.presentmedia">CashAcceptor.PresentMedia</a> command is not supported and items
-are moved to the output position for removal as part of the relevant command, e.g. <em>CashAcceptor.CashIn</em> or
+are moved to the output position for removal as part of the relevant command, e.g., <em>CashAcceptor.CashIn</em> or
 <em>CashAcceptor.CashInRollback</em> where there is implicit shutter control.</p>
 <p>If false then items returned or rejected can be moved to the output position using the
 <em>CashAcceptor.PresentMedia</em> command, this includes items returned or rejected as part of a
@@ -23964,7 +23964,7 @@ command will open and close the shutter implicitly.</p>
 Default: false
 </code></pre>
 </td></tr><tr><td><a id="common.capabilities.completion.description.cashacceptor.positions.preparepresent"></a><p>cashAcceptor/positions/preparePresent</p><p><p>Specifies how the presenting of items is controlled.</p>
-<p>If false then items to be removed are moved to the output position as part of the relevant command. e.g.
+<p>If false then items to be removed are moved to the output position as part of the relevant command. e.g.,
 <em>CashManagement.OpenShutter</em>, <em>CashAcceptor.PresentMedia</em> or <em>CashAcceptor.CashInRollback</em>.</p>
 <p>If true then items are moved to the output position using the <a href="#cashacceptor.preparepresent">CashAcceptor.PreparePresent</a>
 command.</p>
@@ -24076,7 +24076,7 @@ if the CashDispenser interface is not supported.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.cashdispenser.type"></a><p>cashDispenser/type</p><p><p>Supplies the type of Dispenser. Following values are possible:</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.cashdispenser.type"></a><p>cashDispenser/type</p><p><p>Supplies the type of Dispenser. The following values are possible:</p>
 <ul>
 <li><code>tellerBill</code> - The Dispenser is a Teller Bill Dispenser.</li>
 <li><code>selfServiceBill</code> - The Dispenser is a Self-Service Bill Dispenser.</li>
@@ -24482,7 +24482,7 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.check.frontimage.defaultscancolor"></a><p>check/frontImage/defaultScanColor</p><p><p>Specifies the default image color format used by this device (i.e. when not explicitly set).
+</td></tr><tr><td><a id="common.capabilities.completion.description.check.frontimage.defaultscancolor"></a><p>check/frontImage/defaultScanColor</p><p><p>Specifies the default image color format used by this device (i.e., when not explicitly set).
 The following values are possible:</p>
 <ul>
 <li><code>red</code> - The default color is red light.</li>
@@ -24606,7 +24606,7 @@ null for input positions.</p>
 </p><pre><code>Type: boolean, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.check.positions.input.retractareas"></a><p>check/positions/input/retractAreas</p><p><p>Specifies the areas to which items may be retracted from this position. May be null if items can not
+</td></tr><tr><td><a id="common.capabilities.completion.description.check.positions.input.retractareas"></a><p>check/positions/input/retractAreas</p><p><p>Specifies the areas to which items may be retracted from this position. May be null if items cannot
 be retracted from this position.</p>
 </p><pre><code>Type: object, null
 MinProperties: 1
@@ -25923,7 +25923,7 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.printer.readform"></a><p>printer/readForm</p><p><p>Specifies whether the device can read data from media. This property is null if the device can not read data.</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.printer.readform"></a><p>printer/readForm</p><p><p>Specifies whether the device can read data from media. This property is null if the device cannot read data.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -26103,7 +26103,7 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.printer.papersources.exampleproperty1"></a><p>printer/paperSources/exampleProperty1 (example name)</p><p><p>The vendor specific paper source.</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.printer.papersources.exampleproperty1"></a><p>printer/paperSources/exampleProperty1 (example name)</p><p><p>The vendor-specific paper source.</p>
 </p><pre><code>Type: boolean
 Name Pattern: ^[a-zA-Z]([a-zA-Z0-9]*)$
 Default: false
@@ -26158,7 +26158,7 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.printer.frontimagecolorformat.full"></a><p>printer/frontImageColorFormat/full</p><p><p>The device can return scanned images in full color (image contains colors like red, green, blue etc.).</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.printer.frontimagecolorformat.full"></a><p>printer/frontImageColorFormat/full</p><p><p>The device can return scanned images in full color (image contains colors like red, green, blue, etc.).</p>
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
@@ -26745,7 +26745,7 @@ Default: false
 </p><pre><code>Type: boolean
 Default: false
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.camera.cameras.cameraexit02"></a><p>camera/cameras/cameraExit02 (example name)</p><p><p>Allows vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.camera.cameras.cameraexit02"></a><p>camera/cameras/cameraExit02 (example name)</p><p><p>Allows vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: boolean
 Name Pattern: ^camera[0-9A-Za-z]+$
 Default: false
@@ -26756,7 +26756,7 @@ applicable.</p>
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.camera.camdata"></a><p>camera/camData</p><p><p>Specifies whether the methods are supported for adding data to the image. If null, no data can be  added
+</td></tr><tr><td><a id="common.capabilities.completion.description.camera.camdata"></a><p>camera/camData</p><p><p>Specifies whether the methods are supported for adding data to the image. If null, no data can be added
 to the image.</p>
 </p><pre><code>Type: object, null
 Default: null
@@ -26817,7 +26817,7 @@ Default: null
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.capabilities.completion.description.camera.cameradetails.cameraexit02"></a><p>camera/cameraDetails/cameraExit02 (example name)</p><p><p>Allows the details of vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.capabilities.completion.description.camera.cameradetails.cameraexit02"></a><p>camera/cameraDetails/cameraExit02 (example name)</p><p><p>Allows the details of vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: object, null
 Name Pattern: ^camera[0-9A-Za-z]+$
 Default: null
@@ -30144,12 +30144,12 @@ Printer interface is not supported.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.media"></a><p>printer/media</p><p><p>Specifies the state of the print media (i.e. receipt, statement, passbook, etc.) as one of the following
+</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.media"></a><p>printer/media</p><p><p>Specifies the state of the print media (i.e., receipt, statement, passbook, etc.) as one of the following
 values. This property will be null in <a href="#common.status">Common.Status</a> for journal printers or if the
 capability to report the state of the print media is not supported by the device:</p>
 <ul>
 <li><code>unknown</code> - The state of the print media cannot be determined with the device in its current state.</li>
-<li><code>present</code> - Media is in the print position, on the stacker or on the transport (i.e. a passbook in the
+<li><code>present</code> - Media is in the print position, on the stacker or on the transport (i.e., a passbook in the
 parking station is not considered to be present). On devices with continuous paper supplies, this value is
 set when paper is under the print head. On devices with no supply or individual sheet supplies, this value
 is set when paper/media is successfully inserted/loaded.</li>
@@ -30197,7 +30197,7 @@ Default: null
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.paper.vendorspecificpapersupply"></a><p>printer/paper/vendorSpecificPaperSupply (example name)</p><p><p>The state of the additional vendor specific paper supplies. See paper for valid values.</p>
+</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.paper.vendorspecificpapersupply"></a><p>printer/paper/vendorSpecificPaperSupply (example name)</p><p><p>The state of the additional vendor-specific paper supplies. See paper for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
@@ -30280,7 +30280,7 @@ Default: null
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.papertype.exampleproperty1"></a><p>printer/paperType/exampleProperty1 (example name)</p><p><p>The additional vendor specific paper types. See paperType for valid values.</p>
+</td></tr><tr><td><a id="common.statuschangedevent.event.description.printer.papertype.exampleproperty1"></a><p>printer/paperType/exampleProperty1 (example name)</p><p><p>The additional vendor-specific paper types. See paperType for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
@@ -30387,7 +30387,7 @@ See media for valid values.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.statuschangedevent.event.description.camera.media.cameraexit02"></a><p>camera/media/cameraExit02 (example name)</p><p><p>Allows vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.statuschangedevent.event.description.camera.media.cameraexit02"></a><p>camera/media/cameraExit02 (example name)</p><p><p>Allows vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: string, null
 Name Pattern: ^camera[0-9A-Za-z]+$
 Default: null
@@ -30438,7 +30438,7 @@ Default: null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="common.statuschangedevent.event.description.camera.pictures.cameraexit02"></a><p>camera/pictures/cameraExit02 (example name)</p><p><p>Allows vendor specific cameras to be reported. The property name is the name of the camera.</p>
+</td></tr><tr><td><a id="common.statuschangedevent.event.description.camera.pictures.cameraexit02"></a><p>camera/pictures/cameraExit02 (example name)</p><p><p>Allows vendor-specific cameras to be reported. The property name is the name of the camera.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Name Pattern: ^camera[0-9A-Za-z]+$
@@ -35607,7 +35607,7 @@ Required
   <h1 class="chapter-header">6 - Cash Management Interface</h1>
   
     <p>This chapter defines the Cash Management interface functionality and messages.</p>
-<p>This specification describes the functionality of an XFS4IoT compliant Cash
+<p>This specification describes the functionality of an XFS4IoT-compliant Cash
 Management interface. It defines the service-specific
 commands that can be issued to the service using the
 WebSocket endpoint.</p>
@@ -36114,7 +36114,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.gettellerinfo.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.gettellerinfo.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidCurrency</code> - Specified currency not currently available.</li>
 <li><code>invalidTellerId</code> - Invalid teller ID.</li>
@@ -36304,7 +36304,7 @@ are persistent. This command only applies to Teller ATMs.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.settellerinfo.command.description.action"></a><p>action</p><p><p>The action to be performed. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.settellerinfo.command.description.action"></a><p>action</p><p><p>The action to be performed. The following values are possible:</p>
 <ul>
 <li><code>create</code> - A teller is to be added.</li>
 <li><code>modify</code> - Information about an existing teller is to be modified.</li>
@@ -36448,7 +36448,7 @@ Default: 0
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.settellerinfo.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.settellerinfo.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidCurrency</code> - The specified currency is not currently available.</li>
 <li><code>invalidTellerId</code> - The teller ID is invalid.</li>
@@ -36620,7 +36620,7 @@ returned.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getiteminfo.command.description.items.level"></a><p>items/level</p><p><p>Specifies the item's classification. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.getiteminfo.command.description.items.level"></a><p>items/level</p><p><p>Specifies the item's classification. The following values are possible:</p>
 <ul>
 <li><code>unrecognized</code> - The item is not recognized.</li>
 <li><code>counterfeit</code> - The item is recognized as counterfeit.</li>
@@ -36745,14 +36745,14 @@ inserted with the back image face up and the right edge was inserted first.</li>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.signature"></a><p>itemsList/signature</p><p><p>Base64 encoded vendor specific signature data. If no signature is available or has not been requested, then this
+</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.signature"></a><p>itemsList/signature</p><p><p>Base64-encoded vendor-specific signature data. If no signature is available or has not been requested, then this
 is null.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.level"></a><p>itemsList/level</p><p><p>Specifies the item's classification. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.level"></a><p>itemsList/level</p><p><p>Specifies the item's classification. The following values are possible:</p>
 <ul>
 <li><code>unrecognized</code> - The item is not recognized.</li>
 <li><code>counterfeit</code> - The item is recognized as counterfeit.</li>
@@ -36770,7 +36770,7 @@ has not been requested then this is null.</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.image"></a><p>itemsList/image</p><p><p>Base64 encoded binary image data. If the service does not support this function or the image has not
+</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.image"></a><p>itemsList/image</p><p><p>Base64-encoded binary image data. If the service does not support this function or the image has not
 been requested then this is null.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
@@ -36778,7 +36778,7 @@ Format: base64
 Default: null
 </code></pre>
 </td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.onclassificationlist"></a><p>itemsList/onClassificationList</p><p><p>Specifies if the item is on the classification list. If the classification list reporting capability is not
-supported this property will be null. Following values are possible:</p>
+supported this property will be null. The following values are possible:</p>
 <ul>
 <li><code>onClassificationList</code> - The serial number of the items is on the classification list.</li>
 <li><code>notOnClassificationList</code> - The serial number of the items is not on the classification list.</li>
@@ -36787,7 +36787,7 @@ supported this property will be null. Following values are possible:</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.itemlocation"></a><p>itemsList/itemLocation</p><p><p>Specifies the location of the item. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.getiteminfo.completion.description.itemslist.itemlocation"></a><p>itemsList/itemLocation</p><p><p>Specifies the location of the item. The following values are possible:</p>
 <ul>
 <li><code>customer</code> - The item has been presented to the customer.</li>
 <li><code>unknown</code> - The item location is unknown, for example, it may have been removed manually.</li>
@@ -36957,7 +36957,7 @@ an exchange state if applicable.</p>
 Minimum: 0
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.getclassificationlist.completion.description.classificationelements.level"></a><p>classificationElements/level</p><p><p>Specifies the item's classification. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.getclassificationlist.completion.description.classificationelements.level"></a><p>classificationElements/level</p><p><p>Specifies the item's classification. The following values are possible:</p>
 <ul>
 <li><code>unrecognized</code> - The item is not recognized.</li>
 <li><code>counterfeit</code> - The item is recognized as counterfeit.</li>
@@ -37090,7 +37090,7 @@ an exchange state if applicable.</p>
 Minimum: 0
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.setclassificationlist.command.description.classificationelements.level"></a><p>classificationElements/level</p><p><p>Specifies the item's classification. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.setclassificationlist.command.description.classificationelements.level"></a><p>classificationElements/level</p><p><p>Specifies the item's classification. The following values are possible:</p>
 <ul>
 <li><code>unrecognized</code> - The item is not recognized.</li>
 <li><code>counterfeit</code> - The item is recognized as counterfeit.</li>
@@ -37295,7 +37295,7 @@ Default: &quot;outDefault&quot;
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.closeshutter.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.closeshutter.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>unsupportedPosition</code> - The position specified is not supported.</li>
 <li><code>shutterClosed</code> - Shutter was already closed.</li>
@@ -37470,7 +37470,7 @@ Default: &quot;outDefault&quot;
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.openshutter.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.openshutter.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>unsupportedPosition</code> - The position specified is not supported.</li>
 <li><code>shutterNotOpen</code> - Shutter failed to open.</li>
@@ -37600,7 +37600,7 @@ Default: null
 </p><pre><code>Type: string
 Default: &quot;outDefault&quot;
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.retract.command.description.location.retractarea"></a><p>location/retractArea</p><p><p>This value specifies the area to which the items are to be retracted. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.retract.command.description.location.retractarea"></a><p>location/retractArea</p><p><p>This value specifies the area to which the items are to be retracted. The following values are possible:</p>
 <ul>
 <li><code>retract</code> - Retract the items to a retract storage unit.</li>
 <li><code>transport</code> - Retract the items to the transport.</li>
@@ -37690,7 +37690,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.retract.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.retract.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - A problem occurred with a storage unit. A
 <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be sent with the details.</li>
@@ -37813,7 +37813,7 @@ storage unit or position it can set <a href="#cashmanagement.reset.command.prope
 In this case the device will determine where to move any items found.</p>
 <p>When end-to-end (E2E) security is being enforced by a device, if this command would result in notes being moved to a position
 where they would be accessible, this command will be blocked from executing. The exact definition of 'accessible' is
-hardware dependent but, for example, any position outside the safe, or any position where a attacker could access the
+hardware dependent but, for example, any position outside the safe, or any position where an attacker could access the
 cash should mean the command is blocked. Any attempt to execute the command will complete with the completion code
 <em>unsupportedCommand</em>. This is required because there is currently no E2E security defined for this command, and
 if the command were permitted it would be possible to extract cash and bypass E2E security.</p>
@@ -37824,7 +37824,7 @@ items are presented, and the customer takes the presented items, then it is poss
 <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> or a
 <a href="#cashmanagement.incompleteretractevent">CashManagement.IncompleteRetractEvent</a> for the remaining items.</p>
 <p>If items are found inside the device one or more
-<a href="#cashmanagement.mediadetectedevent">CashManagement.MediaDetectedEvents</a> will be generated to inform the application
+<a href="#cashmanagement.mediadetectedevent">CashManagement.MediaDetectedEvent</a> events will be generated to inform the application
 where the items have been moved to.</p>
 <p>The <a href="#common.capabilities.completion.properties.cashacceptor.shuttercontrol">shutterControl</a> property will determine
 whether the shutter is controlled implicitly by this command or whether the application must explicitly open and close
@@ -37908,7 +37908,7 @@ appropriate to the media being stored.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.reset.command.description.position.target"></a><p>position/target</p><p><p>This property specifies the target. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.reset.command.description.position.target"></a><p>position/target</p><p><p>This property specifies the target. The following values are possible:</p>
 <ul>
 <li><code>singleUnit</code> - A single storage unit defined by <em>unit</em>.</li>
 <li><code>retract</code> - A retract storage unit defined by <em>index</em>.</li>
@@ -38012,7 +38012,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.reset.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.reset.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - There is a problem with a storage unit. A
 <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be posted with the details.</li>
@@ -38200,7 +38200,7 @@ Default: null
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.calibratecashunit.command.description.position.target"></a><p>position/target</p><p><p>This property specifies the target. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.calibratecashunit.command.description.position.target"></a><p>position/target</p><p><p>This property specifies the target. The following values are possible:</p>
 <ul>
 <li><code>singleUnit</code> - A single storage unit defined by <em>unit</em>.</li>
 <li><code>retract</code> - A retract storage unit defined by <em>index</em>.</li>
@@ -38301,7 +38301,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.calibratecashunit.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.calibratecashunit.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - A storage unit caused an error. A
 <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be sent with the details.</li>
@@ -38342,7 +38342,7 @@ Default: 0
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.calibratecashunit.completion.description.result.position.target"></a><p>result/position/target</p><p><p>This property specifies the target. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.calibratecashunit.completion.description.result.position.target"></a><p>result/position/target</p><p><p>This property specifies the target. The following values are possible:</p>
 <ul>
 <li><code>singleUnit</code> - A single storage unit defined by <em>unit</em>.</li>
 <li><code>retract</code> - A retract storage unit defined by <em>index</em>.</li>
@@ -38486,7 +38486,7 @@ detection error during the execution of a command.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.noteerrorevent.event.description.reason"></a><p>reason</p><p><p>The reason for the note detection error. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.noteerrorevent.event.description.reason"></a><p>reason</p><p><p>The reason for the note detection error. The following values are possible:</p>
 <ul>
 <li><code>doubleNote</code> - A double note has been detected.</li>
 <li><code>longNote</code> - A long note has been detected.</li>
@@ -38573,7 +38573,7 @@ available for items detected during the cash processing operation.</p>
 </p><pre><code>Type: array (object)
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.infoavailableevent.event.description.iteminfosummary.level"></a><p>itemInfoSummary/level</p><p><p>Specifies the item's classification. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.infoavailableevent.event.description.iteminfosummary.level"></a><p>itemInfoSummary/level</p><p><p>Specifies the item's classification. The following values are possible:</p>
 <ul>
 <li><code>unrecognized</code> - The item is not recognized.</li>
 <li><code>counterfeit</code> - The item is recognized as counterfeit.</li>
@@ -38765,14 +38765,14 @@ by <a href="#storage.getstorage">Storage.GetStorage</a>. Can be null if all valu
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.incompleteretractevent.event.description.reason"></a><p>reason</p><p><p>The reason for not having retracted items. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.incompleteretractevent.event.description.reason"></a><p>reason</p><p><p>The reason for not having retracted items. The following values are possible:</p>
 <ul>
 <li><code>retractFailure</code> - The retract has partially failed for a reason not covered by the other reasons
 listed in this event, for example failing to pick an item to be retracted.</li>
 <li><code>retractAreaFull</code> - The storage area specified in the command payload has become full during the
 retract operation.</li>
 <li><code>foreignItemsDetected</code> - Foreign items have been detected.</li>
-<li><code>invalidBunch</code> - An invalid bunch of items has been detected, e.g. it is too large or could not be
+<li><code>invalidBunch</code> - An invalid bunch of items has been detected, e.g., it is too large or could not be
 processed.</li>
 </ul>
 </p><pre><code>Type: string
@@ -38961,7 +38961,7 @@ applies. Supported positions are reported in <a href="#common.capabilities.compl
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.itemstakenevent.event.description.additionalbunches"></a><p>additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.itemstakenevent.event.description.additionalbunches"></a><p>additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of additional bunches to be presented.</li>
 <li><code>unknown</code> - More than one additional bunch is required but the precise number is unknown.</li>
@@ -39151,7 +39151,7 @@ applies. Supported positions are reported in <a href="#common.capabilities.compl
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashmanagement.itemspresentedevent.event.description.additionalbunches"></a><p>additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. Following values are possible:</p>
+</td></tr><tr><td><a id="cashmanagement.itemspresentedevent.event.description.additionalbunches"></a><p>additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of additional bunches to be presented.</li>
 <li><code>unknown</code> - More than one additional bunch is required but the precise number is unknown.</li>
@@ -39230,7 +39230,7 @@ unable to successfully move the items found, then <em>target</em> will be <em>nu
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashmanagement.mediadetectedevent.event.description.target"></a><p>target</p><p><p>This property specifies the target. Following values are possible:</p>
+    <tr><td><a id="cashmanagement.mediadetectedevent.event.description.target"></a><p>target</p><p><p>This property specifies the target. The following values are possible:</p>
 <ul>
 <li><code>singleUnit</code> - A single storage unit defined by <em>unit</em>.</li>
 <li><code>retract</code> - A retract storage unit defined by <em>index</em>.</li>
@@ -39301,7 +39301,7 @@ Default: null
   <h1 class="chapter-header">7 - Cash Dispenser Interface</h1>
   
     <p>This chapter defines the Cash Dispenser interface functionality and messages.</p>
-<p>This specification describes the functionality of an XFS4IoT compliant Cash
+<p>This specification describes the functionality of an XFS4IoT-compliant Cash
 Dispenser interface. It defines the service-specific
 commands that can be issued to the service using the
 WebSocket endpoint.</p>
@@ -39687,7 +39687,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.getmixtable.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.getmixtable.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidMix</code> - The <em>mix</em> property does not correspond to a defined mix table.</li>
 </ul>
@@ -39928,7 +39928,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.getpresentstatus.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.getpresentstatus.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>unsupportedPosition</code> - The specified output position is not supported.</li>
 </ul>
@@ -39971,7 +39971,7 @@ Name Pattern: ^unit[0-9A-Za-z]+$
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashdispenser.getpresentstatus.completion.description.presentstate"></a><p>presentState</p><p><p>Supplies the status of the last dispense or present operation. Following values are possible:</p>
+</td></tr><tr><td><a id="cashdispenser.getpresentstatus.completion.description.presentstate"></a><p>presentState</p><p><p>Supplies the status of the last dispense or present operation. The following values are possible:</p>
 <ul>
 <li><code>presented</code> - The items were presented. This status is set as soon as the customer has access to the items.</li>
 <li><code>notPresented</code> - The customer has not had access to the items.</li>
@@ -40241,7 +40241,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.denominate.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.denominate.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidCurrency</code> - There are no storage units in the device of the currency specified in the request.</li>
 <li><code>invalidTellerID</code> - Invalid teller ID. This error will never be generated by a Self-Service device.</li>
@@ -40660,7 +40660,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.dispense.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.dispense.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidCurrency</code> - There are no storage units in the device of the currency specified in the request.</li>
 <li><code>invalidTellerID</code> - Invalid teller ID. This error will never be generated by a Self-Service device.</li>
@@ -40723,7 +40723,7 @@ Name Pattern: ^unit[0-9A-Za-z]+$
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashdispenser.dispense.completion.description.bunches"></a><p>bunches</p><p><p>Specifies how many bunches will be required to present the request. Following values are possible:</p>
+</td></tr><tr><td><a id="cashdispenser.dispense.completion.description.bunches"></a><p>bunches</p><p><p>Specifies how many bunches will be required to present the request. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of bunches to be presented.</li>
 <li><code>unknown</code> - More than one bunch is required but the precise number is unknown.</li>
@@ -41058,7 +41058,7 @@ Default: &quot;outDefault&quot;
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.present.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.present.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>shutterNotOpen</code> - The shutter did not open when it should have. No items presented.</li>
 <li><code>shutterOpen</code> - The shutter is open when it should be closed. No items presented.</li>
@@ -41103,7 +41103,7 @@ applies. Supported positions are reported in <a href="#common.capabilities.compl
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="cashdispenser.present.completion.description.position.additionalbunches"></a><p>position/additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. Following values are possible:</p>
+</td></tr><tr><td><a id="cashdispenser.present.completion.description.position.additionalbunches"></a><p>position/additionalBunches</p><p><p>Specifies how many more bunches will be required to present the request. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of additional bunches to be presented.</li>
 <li><code>unknown</code> - More than one additional bunch is required but the precise number is unknown.</li>
@@ -41239,7 +41239,7 @@ unreliable.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.reject.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.reject.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - A storage unit caused a problem. A
 <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be posted with the details.</li>
@@ -41452,7 +41452,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.setmixtable.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.setmixtable.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidMixNumber</code> - The <em>mixNumber</em> is invalid.</li>
 <li><code>invalidMixTable</code> - The contents of at least one of the defined rows of the mix table is incorrect.</li>
@@ -41515,7 +41515,7 @@ will be returned and <em>Storage.StorageErrorEvent</em> events generated for eve
 <p>When <a href="#api.e2esecurity">end-to-end (E2E) security</a> is being enforced by a device, if this command would result in notes
 being moved to a position where they would be accessible, this command will be blocked from executing. The exact
 definition of 'accessible' is hardware dependent but, for example, any position outside the safe, or any position where
-a attacker could access the cash should mean the command is blocked. Any attempt to execute the command will complete
+an attacker could access the cash should mean the command is blocked. Any attempt to execute the command will complete
 with the completion code <em>unsupportedCommand</em>. This is required because there is currently no E2E security defined for
 this command, and if the command were permitted it would be possible to extract cash and bypass E2E security.</p>
 
@@ -41580,7 +41580,7 @@ this command, and if the command were permitted it would be possible to extract 
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashdispenser.testcashunits.command.description.target.target"></a><p>target/target</p><p><p>This property specifies the target. Following values are possible:</p>
+</td></tr><tr><td><a id="cashdispenser.testcashunits.command.description.target.target"></a><p>target/target</p><p><p>This property specifies the target. The following values are possible:</p>
 <ul>
 <li><code>singleUnit</code> - A single storage unit defined by <em>unit</em>.</li>
 <li><code>retract</code> - A retract storage unit defined by <em>index</em>.</li>
@@ -41672,7 +41672,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.testcashunits.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.testcashunits.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - A storage unit caused a problem that meant all storage units could not be tested or
 no storage units were testable. One or more <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a>
@@ -41792,7 +41792,7 @@ possible to extract cash and bypass E2E security.</p>
   </thead>
   <tbody>
     <tr><td><a id="cashdispenser.count.command.description.unit"></a><p>unit</p><p><p>Specifies the unit to empty. If this property is null, all units are emptied.
-Following values are possible:</p>
+The following values are possible:</p>
 <ul>
 <li><code>&lt;storage unit identifier&gt;</code> - The storage unit to be emptied as
 <a href="#storage.getstorage.completion.properties.storage.unit1">identifier</a>.</li>
@@ -41877,7 +41877,7 @@ Default: &quot;outDefault&quot;
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.count.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.count.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>cashUnitError</code> - A storage unit caused a problem. A <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be posted with the details.</li>
 <li><code>unsupportedPosition</code> - The position specified is not supported.</li>
@@ -42040,7 +42040,7 @@ effect and will complete with a successful completion message.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.preparedispense.command.description.action"></a><p>action</p><p><p>A value specifying the type of actions. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.preparedispense.command.description.action"></a><p>action</p><p><p>A value specifying the type of actions. The following values are possible:</p>
 <ul>
 <li><code>start</code> - Initiates the action to prepare for the next dispense command. This command does not wait
 until the device is ready to dispense before returning a completion, it completes as soon as the
@@ -42104,7 +42104,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="cashdispenser.preparedispense.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="cashdispenser.preparedispense.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>exchangeActive</code> - The device is in an exchange state (see <a href="#storage.startexchange">Storage.StartExchange</a>).</li>
 </ul>
@@ -42403,7 +42403,7 @@ Default: null
   <h1 class="chapter-header">8 - Cash Acceptor Interface</h1>
   
     <p>This chapter defines the Cash Acceptor interface functionality and messages.</p>
-<p>This specification describes the functionality of an XFS4IoT compliant Cash Acceptor interface. It defines the
+<p>This specification describes the functionality of an XFS4IoT-compliant Cash Acceptor interface. It defines the
 interface-specific commands that can be issued to the service using the WebSocket endpoint.</p>
 <p>Persistent values are maintained through power failures, open sessions, close sessions and system resets.</p>
 <p>This specification covers the acceptance of items. An &quot;item&quot; is defined as any media that can be accepted and
@@ -42447,13 +42447,13 @@ persistent and is valid until the next <a href="#cashacceptor.cashinstart">CashA
 not deleted by a dispense or check-in transaction.</p>
 <p>If end-to-end security is supported by the hardware, the cash-in status will be protected by a security token. If
 end-to-end security is not supported then it's not possible to guarantee that the cash-in status hasn't been
-altered, possibly by an attacker. To avoid this risk the client  must always call this command and validate the
+altered, possibly by an attacker. To avoid this risk the client must always call this command and validate the
 security token.</p>
 <p>If end-to-end security is being used the caller must pass in a nonce value. This value will be included in the
 security token that is returned. The caller must check that the original nonce value matches the token - if they
 do not match then the token is invalid.</p>
 <p>If end-to-end security is being used the caller must also call
-<a href="#Common.StartSecureOperation">Common.StartSecureOperation</a> with a unique ID before starting any cash in commands.
+<a href="#common.startsecureoperation">Common.StartSecureOperation</a> with a unique ID before starting any cash in commands.
 This unique ID will be included in the token and is used so that a single token can protect multiple transactions.
 Note that the cash values in the token include all values since Common.StartSecureOperation was called. This
 means that, if there have been multiple cash in transactions, the token values will not match the other values in
@@ -42648,12 +42648,12 @@ Minimum: 0
 Default: null
 </code></pre>
 </td></tr><tr><td><a id="cashacceptor.getcashinstatus.completion.description.token"></a><p>token</p><p><p>The cash-in status token that protects the cash-in status. Only returned if a nonce was included in the
-command, and <a href="#Common.StartSecureOperation">Common.StartSecureOperation</a> was called at the start of a
+command, and <a href="#common.startsecureoperation">Common.StartSecureOperation</a> was called at the start of a
 cash-in transaction. See <a href="#api.e2esecurity">end-to-end security</a> for more information.</p>
 <p>An example is</p>
 <pre><code>NONCE=1414,TOKENFORMAT=1,TOKENLENGTH=0182,UNIQUEID=4321,VALIDATEDAMOUNT1=500.00EUR,SUSPECTAMOUNT1=50.00EUR,HMACSHA256=2AD289ECA5FD2DBBFA147796F99C6DC2ED07A975DBADC0CDA81263E1C6966729            
 </code></pre>
-<p>Note that VALIDATEDAMOUNT, SUSPECTAMOUNT, etc are the sum of values since Common.StartSecureOperation was
+<p>Note that VALIDATEDAMOUNT, SUSPECTAMOUNT, etc. are the sum of values since Common.StartSecureOperation was
 called, and may be different to the noteNumberList property.</p>
 </p><pre><code>Type: string, null
 Pattern: ^(?=[!-~]{0,1024}$)NONCE=[0-9A-F]+,TOKENFORMAT=1,TOKENLENGTH=[0-9]{4},(?:[A-Z0-9]+=[^,=]+?,)+HMACSHA256=[0-9A-F]{64}$
@@ -44442,7 +44442,7 @@ then items are not returned immediately and must be presented to the correct out
 <p>On devices with implicit shutter control, the <a href="#cashacceptor.insertitemsevent">CashAcceptor.InsertItemsEvent</a> will be
 generated when the device is ready to start accepting media.</p>
 <p>The application may have to execute this command repeatedly to make sure that all possible signatures are captured.</p>
-<p>If a single note is entered and returned to the customer but cannot be processed fully (e.g. no recognition software in
+<p>If a single note is entered and returned to the customer but cannot be processed fully (e.g., no recognition software in
 the recognition module, the note is not recognized, etc.) then a
 <a href="#cashacceptor.inputrefuseevent">CashAcceptor.InputRefuseEvent</a> will be sent and the command will complete. In this
 case, no note specific output properties will be returned.</p>
@@ -44574,7 +44574,7 @@ inserted with the back image face up and the right edge was inserted first.</li>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashacceptor.createsignature.completion.description.signature"></a><p>signature</p><p><p>Base64 encoded vendor specific signature data. If no signature is available or has not been requested, then this
+</td></tr><tr><td><a id="cashacceptor.createsignature.completion.description.signature"></a><p>signature</p><p><p>Base64-encoded vendor-specific signature data. If no signature is available or has not been requested, then this
 is null.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
@@ -44881,7 +44881,7 @@ inserted with the back image face up and the right edge was inserted first.</li>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="cashacceptor.comparesignature.command.description.referencesignatures.signature"></a><p>referenceSignatures/signature</p><p><p>Base64 encoded vendor specific signature data. If no signature is available or has not been requested, then this
+</td></tr><tr><td><a id="cashacceptor.comparesignature.command.description.referencesignatures.signature"></a><p>referenceSignatures/signature</p><p><p>Base64-encoded vendor-specific signature data. If no signature is available or has not been requested, then this
 is null.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
@@ -46349,7 +46349,7 @@ units.</li>
 <li><code>stackerFull</code> - The intermediate stacker is full.</li>
 <li><code>foreignItemsDetected</code> - Foreign items have been detected in the input position.</li>
 <li><code>invalidBunch</code> - Recognition of the items did not take place. The bunch of notes inserted is
-invalid, e.g. it is too large or was inserted incorrectly.</li>
+invalid, e.g., it is too large or was inserted incorrectly.</li>
 <li><code>counterfeit</code> - One or more counterfeit items have been detected and refused. This is only
 applicable where notes are not classified as level 2 and the device is capable of differentiating
 between invalid and counterfeit items.</li>
@@ -46807,7 +46807,7 @@ Default: 0
   <h1 class="chapter-header">9 - Check Interface</h1>
   
     <p>Check Processing Modules accept one or more media items (Checks, Giros,
-etc) and process these items according to application requirements. The
+etc.) and process these items according to application requirements. The
 Check Interface supports devices that can handle a single item as well as
 those devices that can handle bunches of items. The following are the
 three main device types:</p>
@@ -46815,7 +46815,7 @@ three main device types:</p>
 <li>Single Item: can accept and process a single item at a time.</li>
 <li>Multi-Item Feed with no stacker (known as an escrow in some
 environments): can accept a bunch of media from the customer but
-each item has to be processed fully (i.e. deposited in a storage unit or
+each item has to be processed fully (i.e., deposited in a storage unit or
 returned) before the next item can be processed.</li>
 <li>Multi-Item Feed with a stacker: can accept a bunch of media from the
 customer and all items can be processed together.</li>
@@ -47600,7 +47600,7 @@ been deposited to a storage unit. This value only applies to devices without a s
 Required
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediaonstacker"></a><p>mediaOnStacker</p><p><p>Contains the total number of media items currently on the stacker or null if the device has no stacker. This
-value can change outside of a transaction as the media moves within the device. Following values are possible:</p>
+value can change outside of a transaction as the media moves within the device. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47611,7 +47611,7 @@ Default: null
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.lastmediaintotal"></a><p>lastMediaInTotal</p><p><p>Contains the number of media items processed by the last <a href="#check.mediain">Check.MediaIn</a> command. This count is
 not modified for bunches of items which are refused as a single entity. This count only applies to devices
-with stackers is persistent and is therefore null if not applicable. Following values are possible:</p>
+with stackers is persistent and is therefore null if not applicable. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47621,11 +47621,11 @@ Pattern: ^unknown$|^[0-9]+$
 Default: null
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.lastmediaaddedtostacker"></a><p>lastMediaAddedToStacker</p><p><p>Contains the number of media items on the stacker successfully accepted by the last
-<a href="#check.mediain">Check.MediaIn</a> command.  This count is persistent and is null if the device has no stacker.</p>
+<a href="#check.mediain">Check.MediaIn</a> command. This count is persistent and is null if the device has no stacker.</p>
 <p>The number of media items refused during the last command can be determined by
 <em>lastMediaInTotal</em> - <em>lastMediaAddedToStacker</em>. This is only possible if these values are known
 and do not include bunches of refused items as a single entity.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47637,7 +47637,7 @@ Default: null
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.totalitems"></a><p>totalItems</p><p><p>The total number of items that have been allocated a media ID during the whole of the current transaction
 (if a transaction is active) or last transaction (if no transaction is active). This count does not
 include refused items and Cash items. This count is persistent.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47648,7 +47648,7 @@ Default: &quot;0&quot;
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.totalitemsrefused"></a><p>totalItemsRefused</p><p><p>Contains the total number of refused items during the execution of the whole transaction. This count does
 not include bunches of items which are refused as a single entity without being processed as single items.
-This count is persistent. Following values are possible:</p>
+This count is persistent. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47658,7 +47658,7 @@ Pattern: ^unknown$|^[0-9]+$
 Default: &quot;0&quot;
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.totalbunchesrefused"></a><p>totalBunchesRefused</p><p><p>Contains the total number of refused bunches of items that were not processed as single items.
-This count is persistent. Following values are possible:</p>
+This count is persistent. The following values are possible:</p>
 <ul>
 <li><code>&lt;number&gt;</code> - The number of items.</li>
 <li><code>unknown</code> - The precise number of items is unknown.</li>
@@ -47669,10 +47669,10 @@ Default: &quot;0&quot;
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo"></a><p>mediaInfo</p><p><p>This array contains details of the media items processed during the current or last transaction
 (depending on the value of <a href="#check.gettransactionstatus.completion.description.mediaintransaction">mediaInTransaction</a>).
-The array contains one element for every item that has been allocated a media ID (i.e. items that have been
+The array contains one element for every item that has been allocated a media ID (i.e., items that have been
 reported to the application). If there are no media items, then mediaInfo is null. The media info is available
 until a new transaction is started with the <a href="#check.mediain">Check.MediaIn</a> command. The media location
-information may be updated after a transaction is completed, e.g. if media that was presented to the customer
+information may be updated after a transaction is completed, e.g., if media that was presented to the customer
 is subsequently retracted. The media info is persistent.</p>
 </p><pre><code>Type: array (object), null
 Default: null
@@ -47715,7 +47715,7 @@ Sensitive
 Required
 </code></pre>
 </td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo.image"></a><p>mediaInfo/image</p><p><p>Array of image data. If the Device has
-determined the orientation of the media (i.e. <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
+determined the orientation of the media (i.e., <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
 then all images returned are in the standard orientation and the images will match the image source
 requested by the application. This means that images will be returned with the code line at the bottom,
 and the image of the front and rear of the media item will be returned in the structures associated with
@@ -47745,7 +47745,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -47772,7 +47772,7 @@ Required
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo.image.image"></a><p>mediaInfo/image/image</p><p><p>Base64 encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
+</td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo.image.image"></a><p>mediaInfo/image/image</p><p><p>Base64-encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -47829,7 +47829,7 @@ process a media item that could not be confirmed as being valid. The following v
 </p><pre><code>Type: string
 Default: &quot;ok&quot;
 </code></pre>
-</td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo.customeraccess"></a><p>mediaInfo/customerAccess</p><p><p>Specifies if the media item has been in customer access since it was first deposited, e.g. it has been
+</td></tr><tr><td><a id="check.gettransactionstatus.completion.description.mediainfo.customeraccess"></a><p>mediaInfo/customerAccess</p><p><p>Specifies if the media item has been in customer access since it was first deposited, e.g., it has been
 retracted from a position with customer access. This value can change outside of a media-in transaction as
 the media moves within the device. The following values are possible:</p>
 <ul>
@@ -47879,11 +47879,11 @@ commands. A media-in transaction is initiated by the first <em>Check.MediaIn</em
 command and remains active until the
 transaction is either confirmed through the
 <a href="#check.mediainend">Check.MediaInEnd</a> command, or canceled by the
-<a href="#check.mediainrollback">Check.MediaInRollBack</a>, the <a href="#check.retractmedia">Check.RetractMedia</a> or
+<a href="#check.mediainrollback">Check.MediaInRollback</a>, the <a href="#check.retractmedia">Check.RetractMedia</a> or
 the <a href="#check.reset">Check.Reset</a> command. Multiple calls to the
 <em>Check.MediaIn</em> command can be made while a transaction is
 active to obtain additional items from the customer. If a media-in
-transaction is active (i.e. <a href="#check.gettransactionstatus.completion.description.mediaintransaction">mediaInTransaction</a> is
+transaction is active (i.e., <a href="#check.gettransactionstatus.completion.description.mediaintransaction">mediaInTransaction</a> is
 <em>active</em>) when a <em>Check.MediaIn</em> command is
 successfully canceled or times out, then the transaction
 remains active.</p>
@@ -47915,7 +47915,7 @@ the event does not indicate that the application must return the media
 items, then the application can still elect to return the media items
 using the <a href="#check.presentmedia">Check.PresentMedia</a> command or instead allow the
 refused items to be returned during the <em>Check.MediaInEnd</em> or
-<em>Check.MediaInRollBack</em> commands.</p>
+<em>Check.MediaInRollback</em> commands.</p>
 <p>If there is no stacker on the device or <a href="#check.mediain.command.description.applicationrefuse">applicationRefuse</a> is true
 then just one of the media items inserted are processed by this command,
 and therefore the command completes as soon as the last image for the
@@ -48018,7 +48018,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -48126,7 +48126,7 @@ Default: false
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.mediain.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.mediain.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>stackerFull</code> - The internal stacker is already full or has already reached the limit specified as an input parameter. No media items can be accepted.</li>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
@@ -48240,13 +48240,13 @@ the command will complete with the <em>noMediaPresent</em> error and
 command. If true, the service presents any returned items implicitly and the application does not need
 to call <em>Check.PresentMedia</em>.</p>
 <p>If items have been refused and the <a href="#check.mediarefusedevent">Check.MediaRefusedEvent</a> message
-has indicated that the items must be returned (i.e. <a href="#check.mediarefusedevent.event.description.presentrequired">presentRequired</a>
+has indicated that the items must be returned (i.e., <a href="#check.mediarefusedevent.event.description.presentrequired">presentRequired</a>
 is true) then these items must be returned using the
 <em>Check.PresentMedia</em> command before the
 <a href="#check.mediainend">Check.MediaInEnd</a> command is issued, otherwise a <em>refusedItems</em>
 error will be returned. If items have been
 refused and the <em>Check.MediaRefusedEvent</em> event has indicated that
-the items do not need to be returned (i.e. <em>presentRequired</em> is false)
+the items do not need to be returned (i.e., <em>presentRequired</em> is false)
 then the <em>Check.MediaInEnd</em> command causes any refused items
 which have not yet been returned to the customer (via the
 <em>Check.PresentMedia</em> command) to be returned along with any
@@ -48355,7 +48355,7 @@ successfully.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.mediainend.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.mediainend.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>noMedia</code> - No media is present in the device.</li>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
@@ -48445,14 +48445,14 @@ will be set to <em>rollback</em>.</p>
 command. If true, the service presents any returned items implicitly and the application does not need
 to call <a href="#check.presentmedia">Check.PresentMedia</a>.</p>
 <p>If items have been refused and the <a href="#check.mediarefusedevent">Check.MediaRefusedEvent</a> message
-has indicated that the items must be returned (i.e. <a href="#check.mediarefusedevent.event.description.presentrequired">presentRequired</a>
+has indicated that the items must be returned (i.e., <a href="#check.mediarefusedevent.event.description.presentrequired">presentRequired</a>
 is true) then these items must be returned using the
 <a href="#check.presentmedia">Check.PresentMedia</a> command before the
-<a href="#check.mediainrollback">Check.MediaInRollBack</a> command is issued, otherwise a
+<a href="#check.mediainrollback">Check.MediaInRollback</a> command is issued, otherwise a
 <em>refusedItems</em> error will be returned. If items have been
 refused and the <em>Check.MediaRefusedEvent</em> has indicated that
-the items do not need to be returned (i.e. <em>presentRequired</em> is false)
-then the <em>Check.MediaInRollBack</em> command causes any refused
+the items do not need to be returned (i.e., <em>presentRequired</em> is false)
+then the <em>Check.MediaInRollback</em> command causes any refused
 items which have not yet been returned to the customer (via the
 <a href="#check.presentmedia">Check.PresentMedia</a> command) to be returned along with any
 items that are returned as a result of the rollback. The
@@ -48556,7 +48556,7 @@ successfully.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.mediainrollback.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.mediainrollback.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>noMedia</code> - No media is present in the device.</li>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
@@ -48633,12 +48633,12 @@ Default: 0
     <p>On devices where items can be physically rescanned or
 all the supported image formats can be generated during this command
 (regardless of the images requested during the <a href="#check.mediain">Check.MediaIn</a>
-command), i.e. where <a href="#common.capabilities.completion.description.check.rescan">rescan</a> is true, then this command is
+command), i.e., where <a href="#common.capabilities.completion.description.check.rescan">rescan</a> is true, then this command is
 used to obtain additional images and/or reread the code line for media
 already in the device.</p>
 <p>If <em>rescan</em> is false, this command is used to
 retrieve an image or code line that was initially obtained when the
-media was initially processed (e.g. during the <em>Check.MediaIn</em>
+media was initially processed (e.g., during the <em>Check.MediaIn</em>
 or <a href="#check.getnextitem">Check.GetNextItem</a> command). In this case, all images
 required must have been previously requested during the
 <em>Check.MediaIn</em> command.</p>
@@ -48744,7 +48744,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -48836,7 +48836,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.readimage.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.readimage.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>mediaJammed</code> - The media is jammed.</li>
 <li><code>scannerInop</code> - Only images were requested by the application and these cannot be obtained because the image scanner is inoperative.</li>
@@ -48876,7 +48876,7 @@ Sensitive
 Required
 </code></pre>
 </td></tr><tr><td><a id="check.readimage.completion.description.data.image"></a><p>data/image</p><p><p>Array of image data. If the Device has
-determined the orientation of the media (i.e. <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
+determined the orientation of the media (i.e., <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
 then all images returned are in the standard orientation and the images will match the image source
 requested by the application. This means that images will be returned with the code line at the bottom,
 and the image of the front and rear of the media item will be returned in the structures associated with
@@ -48906,7 +48906,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -48933,7 +48933,7 @@ Required
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="check.readimage.completion.description.data.image.image"></a><p>data/image/image</p><p><p>Base64 encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
+</td></tr><tr><td><a id="check.readimage.completion.description.data.image.image"></a><p>data/image/image</p><p><p>Base64-encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -49029,7 +49029,7 @@ terminating the media-in transaction. This allows customers to correct
 the problem with the media item and reinsert during execution of a
 subsequent <a href="#check.mediain">Check.MediaIn</a> command.</p>
 <p>This command is also used to return items after a
-<a href="#check.mediainend">Check.MediaInEnd</a> or <a href="#check.mediainrollback">Check.MediaInRollBack</a>
+<a href="#check.mediainend">Check.MediaInEnd</a> or <a href="#check.mediainrollback">Check.MediaInRollback</a>
 command when <a href="#common.capabilities.completion.properties.check.presentcontrol">presentControl</a> is false.</p>
 <p>A <a href="#check.mediapresentedevent">Check.MediaPresentedEvent</a> event is generated when media is
 presented and a <a href="#check.mediatakenevent">Check.MediaTakenEvent</a> event is generated when the
@@ -49154,7 +49154,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.presentmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.presentmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>noMedia</code> - No media is present in the device.</li>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
@@ -49333,7 +49333,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.retractmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.retractmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>noMediaPresent</code> - No media present on retract. Either there was no media present (in a position to be retracted) when the command was called or the media was removed during the retract.</li>
 <li><code>mediaJammed</code> - The media is jammed. Operator intervention is required.</li>
@@ -49477,7 +49477,7 @@ text will be printed on all media items that are detected.</p>
 <a href="#common.capabilities.completion.description.check.resetcontrol">resetControl</a> to determine the
 supported options.</p>
 <ul>
-<li><code>eject</code> - Eject the media, i.e. return the media to the customer. Note that more than one position may
+<li><code>eject</code> - Eject the media, i.e., return the media to the customer. Note that more than one position may
 be used to return media.</li>
 <li><code>&lt;storage unit identifier&gt;</code> - The media item is in a storage unit as specified by
 <a href="#storage.getstorage.completion.properties.storage.unit1">identifier</a>.</li>
@@ -49540,7 +49540,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.reset.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.reset.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
 <li><code>mediaJammed</code> - The media is jammed. Operator intervention is required.</li>
@@ -49684,7 +49684,7 @@ be used on all devices without a stacker.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.getnextitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.getnextitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>noItems</code> - There were no items present in the device.</li>
 <li><code>mediaJammed</code> - The media is jammed.</li>
@@ -49836,7 +49836,7 @@ supported.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.actionitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.actionitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
 <li><code>mediaBinError</code> - A storage unit caused a problem. A <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a>
@@ -49895,7 +49895,7 @@ Default: null
     <p>The media that has been presented to the customer will be expelled out of the device.</p>
 <p>This command completes after the bunch has been expelled from the device.</p>
 <p>This command does not end the current media-in transaction. The application must deal with any media remaining within the device, e.g.,
-by using the <a href="#check.mediainrollback">Check.MediaInRollBack</a>, <a href="#check.mediainend">Check.MediaInEnd</a>, or <a href="#check.retractmedia">Check.RetractMedia</a> command.</p>
+by using the <a href="#check.mediainrollback">Check.MediaInRollback</a>, <a href="#check.mediainend">Check.MediaInEnd</a>, or <a href="#check.retractmedia">Check.RetractMedia</a> command.</p>
 
   
 
@@ -49981,7 +49981,7 @@ by using the <a href="#check.mediainrollback">Check.MediaInRollBack</a>, <a href
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.expelmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.expelmedia.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>shutterFail</code> - Open or close of the shutter failed due to manipulation or hardware error.</li>
 <li><code>mediaJammed</code> - The media is jammed.</li>
@@ -50024,7 +50024,7 @@ Default: null
   
     <p>This command is used by applications to indicate if the current media item should be accepted or refused. Applications only use
 this command when the <a href="#check.mediain">Check.MediaIn</a> command is used in the mode where the application can decide if each physically acceptable
-media item should be accepted or refused, i.e. <a href="#check.mediain.command.description.applicationrefuse">applicationRefuse</a> is true.</p>
+media item should be accepted or refused, i.e., <a href="#check.mediain.command.description.applicationrefuse">applicationRefuse</a> is true.</p>
 
   
 
@@ -50130,7 +50130,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.acceptitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.acceptitem.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>mediaJammed</code> - The media is jammed.</li>
 <li><code>noItems</code> - There were no items present in the device.</li>
@@ -50394,7 +50394,7 @@ selected.</p>
 Minimum: 1
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="check.setmediaparameters.command.description.destination"></a><p>destination</p><p><p>Specifies where the item(s) specified by <em>mediaID</em> are to be moved to. Following values are possible:</p>
+</td></tr><tr><td><a id="check.setmediaparameters.command.description.destination"></a><p>destination</p><p><p>Specifies where the item(s) specified by <em>mediaID</em> are to be moved to. The following values are possible:</p>
 <ul>
 <li><code>customer</code> - The item or items are to be returned to the customer.</li>
 <li><code>&lt;storage unit identifier&gt;</code> - The item or items are to be stored in a storage unit with matching
@@ -50444,7 +50444,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -50514,7 +50514,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="check.setmediaparameters.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="check.setmediaparameters.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidMediaID</code> - The requested media ID does not exist.</li>
 <li><code>invalidBin</code> - The specified storage unit cannot accept items.</li>
@@ -50748,11 +50748,11 @@ been refused.</p>
 <li><code>doubleDetect</code> - The media items could not be separated.</li>
 <li><code>refusePosFull</code> - There are too many items in the refuse area. The refused items must be returned to the customer before any additional media items can be accepted.</li>
 <li><code>returnBlocked</code> - Processing of the items did not take place as the bunch of items is blocking the return of other items.</li>
-<li><code>invalidBunch</code> - Processing of the items did not take place as the bunch of items presented is invalid, e.g. it is too large or was presented incorrectly.</li>
+<li><code>invalidBunch</code> - Processing of the items did not take place as the bunch of items presented is invalid, e.g., it is too large or was presented incorrectly.</li>
 <li><code>otherItem</code> - The item was refused for some reason not covered by the other reasons.</li>
 <li><code>otherBunch</code> - The bunch was refused for some reason not covered by the other reasons.</li>
 <li><code>jamming</code> - The media item is causing a jam.</li>
-<li><code>metal</code> - Metal (e.g. staple, paperclip, etc.) was detected in the input position.</li>
+<li><code>metal</code> - Metal (e.g., staple, paperclip, etc.) was detected in the input position.</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -50903,7 +50903,7 @@ Sensitive
 Required
 </code></pre>
 </td></tr><tr><td><a id="check.mediadataevent.event.description.image"></a><p>image</p><p><p>Array of image data. If the Device has
-determined the orientation of the media (i.e. <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
+determined the orientation of the media (i.e., <em>insertOrientation</em> is defined and not set to &quot;unknown&quot;),
 then all images returned are in the standard orientation and the images will match the image source
 requested by the application. This means that images will be returned with the code line at the bottom,
 and the image of the front and rear of the media item will be returned in the structures associated with
@@ -50933,7 +50933,7 @@ Required
 <ul>
 <li><code>binary</code> - The image is binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayScale</code> - The image is gray scale (image contains multiple gray colors).</li>
-<li><code>full</code> - The image is full color (image contains colors like red, green, blue etc.).</li>
+<li><code>full</code> - The image is full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -50960,7 +50960,7 @@ Required
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="check.mediadataevent.event.description.image.image"></a><p>image/image</p><p><p>Base64 encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
+</td></tr><tr><td><a id="check.mediadataevent.event.description.image.image"></a><p>image/image</p><p><p>Base64-encoded image. May be null if no image was obtained or the command <a href="#check.gettransactionstatus.command.properties.includeimage">includeImage</a> property is set to false.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -51041,7 +51041,7 @@ Default: &quot;ok&quot;
 
 
   <p>This reports that an attempt to insert media into the device has been rejected before the
-media was fully inside the device, i.e. no <a href="#check.mediainsertedevent">Check.MediaInsertedEvent</a>
+media was fully inside the device, i.e., no <a href="#check.mediainsertedevent">Check.MediaInsertedEvent</a>
 event has been generated. Rejection of the media will cause the
 <a href="#check.mediain">Check.MediaIn</a> command to complete with a
 <em>mediaRejected</em> error, at which point the media should be
@@ -51096,7 +51096,7 @@ removed.</p>
 <li><code>transport</code> - The media could not be moved inside the device.</li>
 <li><code>shutter</code> - The media was rejected due to the shutter failing to close.</li>
 <li><code>removed</code> - The media was removed (no <a href="#check.mediatakenevent">Check.MediaTakenEvent</a> is expected).</li>
-<li><code>metal</code> - Metal (e.g. staple, paperclip, etc.) was detected in the input position.</li>
+<li><code>metal</code> - Metal (e.g., staple, paperclip, etc.) was detected in the input position.</li>
 <li><code>foreignItems</code> - Foreign items were detected in the input position.</li>
 <li><code>other</code> - The item was rejected for some reason not covered by the other reasons.</li>
 </ul>
@@ -51401,7 +51401,7 @@ Required
 
 <div>
 
-  <h1 class="chapter-header">10 - Mixed Media Inteface</h1>
+  <h1 class="chapter-header">10 - Mixed Media Interface</h1>
   
     <p>This chapter provides information on how to perform Mixed Media transactions. A Mixed Media transaction is
 defined as a single transaction on a single device which can accept different kinds of media, specifically
@@ -51905,7 +51905,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="mixedmedia.setmode.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="mixedmedia.setmode.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>transactionActive</code> - A transaction is active and
 <a href="#common.capabilities.completion.description.mixedmedia.dynamic">dynamic</a> is false.</li>
@@ -64062,13 +64062,13 @@ printing process from the application's view.</p>
 <p><img src="data:image/png;base64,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" alt="GeneratedDiagram"></p>
 <p>The XFS4IoT implementation recognizes that the form object must be supported by job-specific data to fully address printing
 requirements. As an example, a form defining a passbook print line will need to have its origin defined externally in
-order to be reused for different passbook lines. These job specific parameters are supplied on the
+order to be reused for different passbook lines. These job-specific parameters are supplied on the
 <a href="#printer.printform">Printer.PrintForm</a> command.</p>
 <p>In some cases, the application wants to print a block of data without considering it as a series of separate fields. One
-example is a line of journal data, fully formatted by the application. This can be handled by defining a one field form,
+example is a line of journal data, fully formatted by the application. This can be handled by defining a one-field form,
 or by use of the <a href="#printer.printraw">Printer.PrintRaw</a> command.</p>
 <p>The document definition under XFS4IoT printing is standardized to provide portability across vendor implementations. As
-the forms are defined in JSON objects, application or vendor specific extensions can be added as required. As an
+the forms are defined in JSON objects, application- or vendor-specific extensions can be added as required. As an
 example, a vendor providing a graphical form definition tool can produce the field
 definition object format directly. The XFS4IoT requirements for portability are:</p>
 <ul>
@@ -64079,7 +64079,7 @@ format.</li>
 <li>A vendor can extend the field definition source language, but any verbs included in the standard must be implemented
 strictly as defined by the standard. Import and export facilities must be tolerant of source language extensions,
 reporting but ignoring the exceptions.</li>
-<li>Any vendor or application specific properties specified in <a href="#printer.setform">Printer.SetForm</a> or
+<li>Any vendor- or application-specific properties specified in <a href="#printer.setform">Printer.SetForm</a> or
 <a href="#printer.setmedia">Printer.SetMedia</a> will be stored by the service and reported when the form or media is queried.</li>
 </ul>
 <p>A form object consists of the following:</p>
@@ -64117,7 +64117,7 @@ are relative to the <em>position</em> of the sub-form.</li>
       <p>The basic operation of the print devices is managed using some primary commands:</p>
 <ul>
 <li><strong><a href="#printer.setform">Printer.SetForm</a></strong><br/> This command loads a form into the service or deletes existing forms.</li>
-<li><strong><a href="#printer.getformlist">Printer.GetFormList</a></strong><br/> This command reports the list of form into loaded into the service.</li>
+<li><strong><a href="#printer.getformlist">Printer.GetFormList</a></strong><br/> This command reports the list of forms loaded into the service.</li>
 <li><strong><a href="#printer.getqueryform">Printer.GetQueryForm</a></strong><br/> This command retrieves the form header information, and the
 list of fields.</li>
 <li><strong><a href="#printer.printform">Printer.PrintForm</a></strong><br/> This command includes as parameter data the name of the form to
@@ -65500,14 +65500,14 @@ Default: &quot;topLeft&quot;
 </code></pre>
 </td></tr><tr><td><a id="printer.getqueryform.completion.description.form.alignment.x"></a><p>form/alignment/x</p><p><p>Horizontal offset relative to the horizontal alignment specified by <em>relative</em> in the base unit
 of the form. Always specified as a
-positive value (i.e. if aligned to the right side of the media, means offset the form to the left).</p>
+positive value (i.e., if aligned to the right side of the media, means offset the form to the left).</p>
 </p><pre><code>Type: integer
 Minimum: 0
 Default: 0
 </code></pre>
 </td></tr><tr><td><a id="printer.getqueryform.completion.description.form.alignment.y"></a><p>form/alignment/y</p><p><p>Vertical offset relative to the vertical alignment specified by <em>relative</em> in the base unit
 of the form. Always specified as a
-positive value (i.e. if aligned to the bottom of the media, means offset the form upward).</p>
+positive value (i.e., if aligned to the bottom of the media, means offset the form upward).</p>
 </p><pre><code>Type: integer
 Minimum: 0
 Default: 0
@@ -65877,7 +65877,7 @@ Default: &quot;left&quot;
 </p><pre><code>Type: string
 Default: &quot;bottom&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.fields.field 1.color"></a><p>form/fields/Field 1/color</p><p><p>Specifies the color. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.fields.field 1.color"></a><p>form/fields/Field 1/color</p><p><p>Specifies the color. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -66047,7 +66047,7 @@ Default: &quot;terminate&quot;
 </p><pre><code>Type: string
 Default: &quot;singleThin&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.color"></a><p>form/frames/Frame 1/color</p><p><p>Specifies the color for the frame lines. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.color"></a><p>form/frames/Frame 1/color</p><p><p>Specifies the color for the frame lines. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -66062,7 +66062,7 @@ Default: &quot;singleThin&quot;
 Pattern: ^black$|^white$|^gray$|^red$|^blue$|^green$|^yellow$|^([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])$
 Default: &quot;black&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.fillcolor"></a><p>form/frames/Frame 1/fillColor</p><p><p>Specifies the color for the interior of the frame. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.fillcolor"></a><p>form/frames/Frame 1/fillColor</p><p><p>Specifies the color for the interior of the frame. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -66077,7 +66077,7 @@ Default: &quot;black&quot;
 Pattern: ^black$|^white$|^gray$|^red$|^blue$|^green$|^yellow$|^([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])$
 Default: &quot;black&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.fillstyle"></a><p>form/frames/Frame 1/fillStyle</p><p><p>Specifies the style for filling the interior of the frame. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.getqueryform.completion.description.form.frames.frame 1.fillstyle"></a><p>form/frames/Frame 1/fillStyle</p><p><p>Specifies the style for filling the interior of the frame. The following values are possible:</p>
 <ul>
 <li><code>none</code> - No filling.</li>
 <li><code>solid</code> - Solid color.</li>
@@ -66326,7 +66326,7 @@ Default: &quot;generic&quot;
 <li><code>aux</code> - The auxiliary paper source.</li>
 <li><code>aux2</code> - The second auxiliary paper source.</li>
 <li><code>park</code> - The park paper source.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^any$|^upper$|^lower$|^external$|^aux$|^aux2$|^park$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -66942,7 +66942,7 @@ Default: &quot;left&quot;
 </p><pre><code>Type: string
 Default: &quot;bottom&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.getqueryfield.completion.description.fields.field 1.color"></a><p>fields/Field 1/color</p><p><p>Specifies the color. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.getqueryfield.completion.description.fields.field 1.color"></a><p>fields/Field 1/color</p><p><p>Specifies the color. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -67405,7 +67405,7 @@ Required
 </code></pre>
 </td></tr><tr><td><a id="printer.printform.command.description.offsetx"></a><p>offsetX</p><p><p>Specifies the horizontal offset of the form, relative to the horizontal alignment specified in
 <a href="#printer.printform.command.properties.alignment">alignment</a>, in horizontal resolution units (from
-form definition); always a positive number (i.e. if aligned to the right side of the media, means
+form definition); always a positive number (i.e., if aligned to the right side of the media, means
 offset the form to the left). If not specified, the <em>x</em> value from the
 form definition should be used.</p>
 </p><pre><code>Type: integer
@@ -67413,7 +67413,7 @@ Minimum: 0
 Default: 0
 </code></pre>
 </td></tr><tr><td><a id="printer.printform.command.description.offsety"></a><p>offsetY</p><p><p>Specifies the vertical offset of the form, relative to the vertical alignment specified in
-<em>alignment</em>, in vertical resolution units (from form definition); always a positive number (i.e. if
+<em>alignment</em>, in vertical resolution units (from form definition); always a positive number (i.e., if
 aligned to the bottom of the media, means offset the form upward). If not specified,
 the <em>y</em> value from the form definition should be used.</p>
 </p><pre><code>Type: integer
@@ -67543,7 +67543,7 @@ supply.</li>
 <li><code>aux2</code> - Use the second auxiliary paper source.</li>
 <li><code>park</code> - Use the parking station paper source.</li>
 <li><code>any</code> - Use any paper source, it is determined by the service.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^upper$|^lower$|^external$|^aux$|^aux2$|^park$|^any$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -67625,7 +67625,7 @@ still in the device.</li>
 <li><code>paperOut</code> - The paper supply is empty.</li>
 <li><code>inkOut</code> - No stamping possible, stamping ink supply empty.</li>
 <li><code>tonerOut</code> - Toner or ink supply is empty or printing contrast with ribbon is not sufficient.</li>
-<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g.
+<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g.,
 <a href="#printer.printform.command.properties.mediacontrol">mediaControl</a> = park and park position is
 busy).</li>
 <li><code>sourceInvalid</code> - The selected paper source is not supported by the hardware.</li>
@@ -67691,7 +67691,7 @@ Default: null
   
 
   
-    <p>This command is used to send raw data (a byte string of device dependent data) to the physical device.</p>
+    <p>This command is used to send raw data (a byte string of device-dependent data) to the physical device.</p>
 <p>Applications which send raw data to a device will typically not be device or vendor independent. Problems with the
 use of this command include:</p>
 <ol>
@@ -67750,7 +67750,7 @@ particular, in ways that the service may not be aware of).</li>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="printer.printraw.command.description.inputdata"></a><p>inputData</p><p><p>Specifies that input data from the device is expected in response to sending the raw data (i.e. the
+    <tr><td><a id="printer.printraw.command.description.inputdata"></a><p>inputData</p><p><p>Specifies that input data from the device is expected in response to sending the raw data (i.e., the
 data contains a command requesting data). Possible values are:</p>
 <ul>
 <li><code>no</code> - No input data is expected.</li>
@@ -67759,7 +67759,7 @@ data contains a command requesting data). Possible values are:</p>
 </p><pre><code>Type: string
 Required
 </code></pre>
-</td></tr><tr><td><a id="printer.printraw.command.description.data"></a><p>data</p><p><p>Base64 encoded device dependent data to be sent to the device.</p>
+</td></tr><tr><td><a id="printer.printraw.command.description.data"></a><p>data</p><p><p>Base64-encoded device-dependent data to be sent to the device.</p>
 </p><pre><code>Type: string
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -67835,7 +67835,7 @@ presented and before the command could complete successfully.</li>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="printer.printraw.completion.description.data"></a><p>data</p><p><p>Base64 encoded device dependent data received from the device. This may be null if no data is requested or
+</td></tr><tr><td><a id="printer.printraw.completion.description.data"></a><p>data</p><p><p>Base64-encoded device-dependent data received from the device. This may be null if no data is requested or
 returned.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
@@ -68053,7 +68053,7 @@ supply.</li>
 <li><code>aux2</code> - Use the second auxiliary paper source.</li>
 <li><code>park</code> - Use the parking station paper source.</li>
 <li><code>any</code> - Use any paper source, it is determined by the service.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^upper$|^lower$|^external$|^aux$|^aux2$|^park$|^any$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -68126,9 +68126,9 @@ still in the device.</li>
 <li><code>pageTurnFail</code> - The device was not able to turn the page.</li>
 <li><code>mediaTurnFail</code> - The device was not able to turn the inserted media.</li>
 <li><code>inkOut</code> - No stamping possible, stamping ink supply empty.</li>
-<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g. <em>park</em> and the parking
+<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g., <em>park</em> and the parking
 station is busy).</li>
-<li><code>mediaOverflow</code> - The print request has overflowed the print media (e.g. print on a single sheet
+<li><code>mediaOverflow</code> - The print request has overflowed the print media (e.g., print on a single sheet
 printer exceeded one page).</li>
 <li><code>mediaRetained</code> - Media has been retracted in attempts to eject it. The device is clear and can
 be used.</li>
@@ -68197,7 +68197,7 @@ If the <a href="#printer.getquerymedia.completion.description.media.mediatype">m
 <a href="#printer.getqueryform.completion.description.form.fields.field%201.fieldtype">field(s) type</a> is <em>text</em>, and the service and the underlying passbook
 printer are capable of detecting available passbook print lines, then the field(s) will be returned with an empty
 string as the value if the field is available for passbook printing. Field(s) unavailable for passbook printing
-will not be returned. The service will examine the passbook text field(s) supplied in the <em>fieldNames</em> field, and,
+will not be returned. The service will examine the passbook text field(s) supplied in the <em>fieldNames</em> field, and
 with the form/fields definition and the underlying passbook printer capability, determine which fields should be
 available for passbook printing. Some examples illustrate this:</p>
 <ol>
@@ -68445,7 +68445,7 @@ still in the device.</li>
 <li><code>mediaJammed</code> - The media is jammed.</li>
 <li><code>inkOut</code> - No stamping possible, stamping ink supply empty.</li>
 <li><code>lampInoperative</code> - Imaging lamp is inoperative.</li>
-<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g.
+<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g.,
 <a href="#printer.readform.command.properties.mediacontrol">mediaControl</a> = park and park position is busy).</li>
 <li><code>mediaSize</code> - The media entered has an incorrect size.</li>
 <li><code>mediaRejected</code> - The media was rejected during the insertion phase. The
@@ -68453,7 +68453,7 @@ still in the device.</li>
 device is still operational.</li>
 <li><code>msfError</code> - The MSF read operation specified by the form definition could not be completed
 successfully due to invalid magnetic stripe data.</li>
-<li><code>noMSF</code> -  No magnetic stripe found; media may have been inserted or pulled through the wrong
+<li><code>noMSF</code> - No magnetic stripe found; media may have been inserted or pulled through the wrong
 way.</li>
 </ul>
 </p><pre><code>Type: string, null
@@ -68593,7 +68593,7 @@ Required
 <ul>
 <li><code>binary</code> - Binary (image contains two colors, usually the colors black and white).</li>
 <li><code>grayscale</code> - Gray scale (image contains multiple gray colors).</li>
-<li><code>fullcolor</code> - Full color (image contains colors like red, green, blue etc.).</li>
+<li><code>fullcolor</code> - Full color (image contains colors like red, green, blue, etc.).</li>
 </ul>
 </p><pre><code>Type: string
 Required
@@ -68704,7 +68704,7 @@ one of the following values:</p>
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="printer.readimage.completion.description.images.front.data"></a><p>images/front/data</p><p><p>This contains the Base64 encoded image. This may be null if no image is returned.</p>
+</td></tr><tr><td><a id="printer.readimage.completion.description.images.front.data"></a><p>images/front/data</p><p><p>This contains the Base64-encoded image. This may be null if no image is returned.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -69359,7 +69359,7 @@ supply.</li>
 <li><code>aux2</code> - Use the second auxiliary paper source.</li>
 <li><code>park</code> - Use the parking station paper source.</li>
 <li><code>any</code> - Use any paper source, it is determined by the service.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^upper$|^lower$|^external$|^aux$|^aux2$|^park$|^any$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -69421,7 +69421,7 @@ Default: &quot;any&quot;
 <ul>
 <li><code>paperJammed</code> - The paper is jammed.</li>
 <li><code>paperOut</code> - The paper supply is empty.</li>
-<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g. there is already media in
+<li><code>sequenceInvalid</code> - Programming error. Invalid command sequence (e.g., there is already media in
 the print position).</li>
 <li><code>sourceInvalid</code> - The selected paper source is not supported by the hardware.</li>
 <li><code>mediaRetracted</code> - Presented media was automatically retracted before all wads could be
@@ -70164,14 +70164,14 @@ Default: &quot;topLeft&quot;
 </code></pre>
 </td></tr><tr><td><a id="printer.setform.command.description.form.alignment.x"></a><p>form/alignment/x</p><p><p>Horizontal offset relative to the horizontal alignment specified by <em>relative</em> in the base unit
 of the form. Always specified as a
-positive value (i.e. if aligned to the right side of the media, means offset the form to the left).</p>
+positive value (i.e., if aligned to the right side of the media, means offset the form to the left).</p>
 </p><pre><code>Type: integer
 Minimum: 0
 Default: 0
 </code></pre>
 </td></tr><tr><td><a id="printer.setform.command.description.form.alignment.y"></a><p>form/alignment/y</p><p><p>Vertical offset relative to the vertical alignment specified by <em>relative</em> in the base unit
 of the form. Always specified as a
-positive value (i.e. if aligned to the bottom of the media, means offset the form upward).</p>
+positive value (i.e., if aligned to the bottom of the media, means offset the form upward).</p>
 </p><pre><code>Type: integer
 Minimum: 0
 Default: 0
@@ -70541,7 +70541,7 @@ Default: &quot;left&quot;
 </p><pre><code>Type: string
 Default: &quot;bottom&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.setform.command.description.form.fields.field 1.color"></a><p>form/fields/Field 1/color</p><p><p>Specifies the color. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.setform.command.description.form.fields.field 1.color"></a><p>form/fields/Field 1/color</p><p><p>Specifies the color. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -70711,7 +70711,7 @@ Default: &quot;terminate&quot;
 </p><pre><code>Type: string
 Default: &quot;singleThin&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.color"></a><p>form/frames/Frame 1/color</p><p><p>Specifies the color for the frame lines. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.color"></a><p>form/frames/Frame 1/color</p><p><p>Specifies the color for the frame lines. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -70726,7 +70726,7 @@ Default: &quot;singleThin&quot;
 Pattern: ^black$|^white$|^gray$|^red$|^blue$|^green$|^yellow$|^([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])$
 Default: &quot;black&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.fillcolor"></a><p>form/frames/Frame 1/fillColor</p><p><p>Specifies the color for the interior of the frame. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.fillcolor"></a><p>form/frames/Frame 1/fillColor</p><p><p>Specifies the color for the interior of the frame. The following values are possible:</p>
 <ul>
 <li><code>black</code></li>
 <li><code>white</code></li>
@@ -70741,7 +70741,7 @@ Default: &quot;black&quot;
 Pattern: ^black$|^white$|^gray$|^red$|^blue$|^green$|^yellow$|^([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]),([01]?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])$
 Default: &quot;black&quot;
 </code></pre>
-</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.fillstyle"></a><p>form/frames/Frame 1/fillStyle</p><p><p>Specifies the style for filling the interior of the frame. Following values are possible:</p>
+</td></tr><tr><td><a id="printer.setform.command.description.form.frames.frame 1.fillstyle"></a><p>form/frames/Frame 1/fillStyle</p><p><p>Specifies the style for filling the interior of the frame. The following values are possible:</p>
 <ul>
 <li><code>none</code> - No filling.</li>
 <li><code>solid</code> - Solid color.</li>
@@ -70998,7 +70998,7 @@ Default: &quot;generic&quot;
 <li><code>aux</code> - The auxiliary paper source.</li>
 <li><code>aux2</code> - The second auxiliary paper source.</li>
 <li><code>park</code> - The park paper source.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^any$|^upper$|^lower$|^external$|^aux$|^aux2$|^park$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -71467,7 +71467,7 @@ Required
 Required
 </code></pre>
 </td></tr><tr><td><a id="printer.fielderrorevent.event.description.failure"></a><p>failure</p><p><p>Specifies the type of failure. This property will be null if the
-form field type is not supported with the device, otherwsie one of the following:</p>
+form field type is not supported with the device, otherwise one of the following:</p>
 <ul>
 <li><code>required</code> - The specified field must be supplied by the application.</li>
 <li><code>staticOverwrite</code> - The specified field is static and thus cannot be overwritten by the application.</li>
@@ -71475,7 +71475,7 @@ form field type is not supported with the device, otherwsie one of the following
 <li><code>notFound</code> - The specified field does not exist.</li>
 <li><code>notRead</code> - The specified field is not an input field.</li>
 <li><code>notWrite</code> - An attempt was made to write to an input field.</li>
-<li><code>hwerror</code> - The specified field uses special hardware (e.g. OCR, Low/High coercivity, etc.) and an error occurred.</li>
+<li><code>hwerror</code> - The specified field uses special hardware (e.g., OCR, Low/High coercivity, etc.) and an error occurred.</li>
 <li><code>graphic</code> - The specified graphic image could not be printed.</li>
 </ul>
 </p><pre><code>Type: string, null
@@ -71558,7 +71558,7 @@ Required
 Required
 </code></pre>
 </td></tr><tr><td><a id="printer.fieldwarningevent.event.description.failure"></a><p>failure</p><p><p>Specifies the type of failure. This property will be null if the
-form field type is not supported with the device, otherwsie one of the following:</p>
+form field type is not supported with the device, otherwise one of the following:</p>
 <ul>
 <li><code>required</code> - The specified field must be supplied by the application.</li>
 <li><code>staticOverwrite</code> - The specified field is static and thus cannot be overwritten by the application.</li>
@@ -71566,7 +71566,7 @@ form field type is not supported with the device, otherwsie one of the following
 <li><code>notFound</code> - The specified field does not exist.</li>
 <li><code>notRead</code> - The specified field is not an input field.</li>
 <li><code>notWrite</code> - An attempt was made to write to an input field.</li>
-<li><code>hwerror</code> - The specified field uses special hardware (e.g. OCR, Low/High coercivity, etc.) and an error occurred.</li>
+<li><code>hwerror</code> - The specified field uses special hardware (e.g., OCR, Low/High coercivity, etc.) and an error occurred.</li>
 <li><code>graphic</code> - The specified graphic image could not be printed.</li>
 </ul>
 </p><pre><code>Type: string, null
@@ -72096,7 +72096,7 @@ supply.</li>
 <li><code>external</code> - The external paper.</li>
 <li><code>aux</code> - The auxiliary paper source.</li>
 <li><code>aux2</code> - The second auxiliary paper source.</li>
-<li><code>&lt;paper source identifier&gt;</code> - The vendor specific paper source.</li>
+<li><code>&lt;paper source identifier&gt;</code> - The vendor-specific paper source.</li>
 </ul>
 </p><pre><code>Type: string
 Pattern: ^upper$|^lower$|^external$|^aux$|^aux2$|^[a-zA-Z]([a-zA-Z0-9]*)$
@@ -78957,7 +78957,7 @@ client to prompt a user to correct it.</p>
   <h1 class="chapter-header">19 - Camera Interface</h1>
   
     <p>This chapter defines the Camera interface functionality and messages under XFS4IoT.</p>
-<p>Banking camera systems usually consist of a recorder, a video mixer and one or more cameras. If there are several cameras, each camera focuses a special place within the self-service area (e.g. the room, the customer or the cash tray). By using the video mixer, it can be decided which of the cameras should take the next image. Furthermore, data can be given to be inserted in the image (e.g. date, time or bank code).</p>
+<p>Banking camera systems usually consist of a recorder, a video mixer and one or more cameras. If there are several cameras, each camera focuses a special place within the self-service area (e.g., the room, the customer or the cash tray). By using the video mixer, it can be decided which of the cameras should take the next image. Furthermore, data can be given to be inserted in the image (e.g., date, time or bank code).</p>
 <p>If there is only one camera that can switch to take images from different positions, it is presented by the service as a set of cameras, one for each of its possible positions.</p>
 
   
@@ -79058,7 +79058,7 @@ Data to be displayed on the image can be specified using the <em>camData</em> pr
 <li><code>room</code> - Monitors the whole self-service area.</li>
 <li><code>person</code> - Monitors the person standing in front of the self-service machine.</li>
 <li><code>exitSlot</code> - Monitors the exit slot(s) of the self-service machine.</li>
-<li><code>camera&lt;camera identifier&gt;</code> - A vendor specific camera reported by
+<li><code>camera&lt;camera identifier&gt;</code> - A vendor-specific camera reported by
 <a href="#common.capabilities.completion.description.camera.cameras">cameras</a></li>
 </ul>
 </p><pre><code>Type: string
@@ -79071,8 +79071,8 @@ Required
 exceeded it will be truncated. In this case or if the text given is invalid, a
 <a href="#camera.invaliddataevent">Camera.InvalidDataEvent</a> event will be generated. Nevertheless,
 the image is taken.</p>
-<p>No special formatting or substitution is supported in this string. Therefore if for example a date or time
-is required then it must be included in this string as intended to appear in the image.</p>
+<p>No special formatting or substitution is supported in this string. Therefore, if, for example, a date or time
+is required, then it must be included in this string as intended to appear in the image.</p>
 <p>This property is deprecated and has been replaced by <a href="#camera.takepicture.command.description.captions">captions</a>.</p>
 </p><pre><code>Type: string, null
 Default: null
@@ -79083,7 +79083,7 @@ same as the ratio of maximum pixel reported in
 <em>camera</em>. If the ratio is different from the maximum pixel, the larger of width and height will be used as
 one side of the output image, and the other side will be scaled by the same ratio of maximum pixel.
 This size cannot be larger than the maximum pixel size. Even if only one side's pixel size is larger than
-the maximum pixel size. this will be treated as null. If set null, the maximum pixel size will be used.</p>
+the maximum pixel size, this will be treated as null. If set to null, the maximum pixel size will be used.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -79103,8 +79103,8 @@ Required
 Default: null
 </code></pre>
 </td></tr><tr><td><a id="camera.takepicture.command.description.captions.text"></a><p>captions/text</p><p><p>The text string to be displayed on the image.</p>
-<p>No special formatting or substitution is supported in this string. Therefore if for example a date
-or time is required then it must be included in this string as intended to appear in the image.</p>
+<p>No special formatting or substitution is supported in this string. Therefore, if, for example, a date
+or time is required, then it must be included in this string as intended to appear in the image.</p>
 </p><pre><code>Type: string
 Required
 </code></pre>
@@ -79180,7 +79180,7 @@ Default: 0
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="camera.takepicture.completion.description.picturefile"></a><p>pictureFile</p><p><p>The base64 encoded data representing the image. This may be null if there is no image.</p>
+</td></tr><tr><td><a id="camera.takepicture.completion.description.picturefile"></a><p>pictureFile</p><p><p>The Base64-encoded data representing the image. This may be null if there is no image.</p>
 </p><pre><code>Type: string, null
 Pattern: ^([a-zA-Z0-9+/]{4})*([a-zA-Z0-9+/]{4}|[a-zA-Z0-9+/]{2}([a-zA-Z0-9+/]|=)=)$
 Format: base64
@@ -79468,7 +79468,7 @@ amount remaining is reported by <a href="#common.status.completion.description.c
   <tbody>
     <tr><td><a id="camera.mediathresholdevent.event.description.mediathreshold"></a><p>mediaThreshold</p><p><p>Specified as one of the following.</p>
 <ul>
-<li><code>ok</code> - The recording media is a good state.</li>
+<li><code>ok</code> - The recording media is in a good state.</li>
 <li><code>high</code> - The recording media is almost full.</li>
 <li><code>full</code> - The recording media is full.</li>
 </ul>
@@ -83601,7 +83601,7 @@ Required
   <h1 class="chapter-header">24 - Storage Interface</h1>
   
     <p>This chapter defines the Storage interface functionality and messages.</p>
-<p>This specification describes the functionality of an XFS4IoT compliant Storage
+<p>This specification describes the functionality of an XFS4IoT-compliant Storage
 interface. It defines the service-specific commands that can be issued to the service using the
 WebSocket endpoint.</p>
 <p>This interface is to be used together with other interfaces which require media storage
@@ -84455,7 +84455,7 @@ is inoperable or vice-versa. This property allows the service to report that one
 the other is not, without taking the storage unit out of service completely with
 <a href="#storage.getstorage.completion.properties.storage.unit1.status">status</a> or
 <a href="#storage.getstorage.completion.properties.storage.unit1.cash.status.replenishmentstatus">replenishmentStatus</a>.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>dispenseInoperative</code> - Dispense operations are possible and deposit operations are not possible on
 this recycling storage unit.</li>
@@ -84908,7 +84908,7 @@ Storage Unit Identifier to which this BanknoteNeutralization is linked. Otherwis
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer"></a><p>storage/unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer"></a><p>storage/unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -84927,12 +84927,12 @@ the index of the retract bin in XFS 3.x migration.</p>
 Minimum: 1
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer.status.initial"></a><p>storage/unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer.status.initial"></a><p>storage/unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer.status.in"></a><p>storage/unit1/printer/status/in</p><p><p>The printer related items added to the unit since the last replenishment. The total number of items in the
+</td></tr><tr><td><a id="storage.getstorage.completion.description.storage.unit1.printer.status.in"></a><p>storage/unit1/printer/status/in</p><p><p>The printer-related items added to the unit since the last replenishment. The total number of items in the
 storage unit may be determined by adding this to <em>initial</em>. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
@@ -85479,7 +85479,7 @@ maintained through power failures, opens, closes and system resets. This initial
 Minimum: 0
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.setstorage.command.description.storage.unit1.printer"></a><p>storage/unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.setstorage.command.description.storage.unit1.printer"></a><p>storage/unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -85488,7 +85488,7 @@ of properties can be set directly, others may be modified indirectly. May be nul
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.setstorage.command.description.storage.unit1.printer.status.initial"></a><p>storage/unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.setstorage.command.description.storage.unit1.printer.status.initial"></a><p>storage/unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer
 Minimum: 0
 Required
@@ -85545,7 +85545,7 @@ Required
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="storage.setstorage.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="storage.setstorage.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>invalidUnit</code> - Invalid unit.</li>
 <li><code>noExchangeActive</code> - The device is not in an exchange state and a request has been made to
@@ -85698,7 +85698,7 @@ until the <em>Storage.EndExchange</em> command is performed.</p>
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="storage.startexchange.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="storage.startexchange.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>storageUnitError</code> - An error occurred with a storage unit while performing the exchange
 operation. A <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> will be sent with the
@@ -85842,7 +85842,7 @@ successfully updated. If no units could be updated then an error code will be re
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="storage.endexchange.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. Following values are possible:</p>
+    <tr><td><a id="storage.endexchange.completion.description.errorcode"></a><p>errorCode</p><p><p>Specifies the error code if applicable, otherwise null. The following values are possible:</p>
 <ul>
 <li><code>storageUnitError</code> - A storage unit problem occurred that meant no storage units could be
 updated. One or more <a href="#storage.storageerrorevent">Storage.StorageErrorEvent</a> events will be sent with
@@ -86115,7 +86115,7 @@ Default: null
     </tr>
   </thead>
   <tbody>
-    <tr><td><a id="storage.storageerrorevent.event.description.failure"></a><p>failure</p><p><p>Specifies the kind of failure that occurred in the storage unit. Following values are possible:</p>
+    <tr><td><a id="storage.storageerrorevent.event.description.failure"></a><p>failure</p><p><p>Specifies the kind of failure that occurred in the storage unit. The following values are possible:</p>
 <ul>
 <li><code>empty</code> - Specified storage unit is empty.</li>
 <li><code>error</code> - Specified storage unit has malfunctioned.</li>
@@ -86565,7 +86565,7 @@ is inoperable or vice-versa. This property allows the service to report that one
 the other is not, without taking the storage unit out of service completely with
 <a href="#storage.getstorage.completion.properties.storage.unit1.status">status</a> or
 <a href="#storage.getstorage.completion.properties.storage.unit1.cash.status.replenishmentstatus">replenishmentStatus</a>.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>dispenseInoperative</code> - Dispense operations are possible and deposit operations are not possible on
 this recycling storage unit.</li>
@@ -87018,7 +87018,7 @@ Storage Unit Identifier to which this BanknoteNeutralization is linked. Otherwis
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer"></a><p>unit/unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer"></a><p>unit/unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -87037,12 +87037,12 @@ the index of the retract bin in XFS 3.x migration.</p>
 Minimum: 1
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer.status.initial"></a><p>unit/unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer.status.initial"></a><p>unit/unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer.status.in"></a><p>unit/unit1/printer/status/in</p><p><p>The printer related items added to the unit since the last replenishment. The total number of items in the
+</td></tr><tr><td><a id="storage.storageerrorevent.event.description.unit.unit1.printer.status.in"></a><p>unit/unit1/printer/status/in</p><p><p>The printer-related items added to the unit since the last replenishment. The total number of items in the
 storage unit may be determined by adding this to <em>initial</em>. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
@@ -87742,7 +87742,7 @@ is inoperable or vice-versa. This property allows the service to report that one
 the other is not, without taking the storage unit out of service completely with
 <a href="#storage.getstorage.completion.properties.storage.unit1.status">status</a> or
 <a href="#storage.getstorage.completion.properties.storage.unit1.cash.status.replenishmentstatus">replenishmentStatus</a>.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>dispenseInoperative</code> - Dispense operations are possible and deposit operations are not possible on
 this recycling storage unit.</li>
@@ -88195,7 +88195,7 @@ Storage Unit Identifier to which this BanknoteNeutralization is linked. Otherwis
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -88214,12 +88214,12 @@ the index of the retract bin in XFS 3.x migration.</p>
 Minimum: 1
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer related items added to the unit since the last replenishment. The total number of items in the
+</td></tr><tr><td><a id="storage.countschangedevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer-related items added to the unit since the last replenishment. The total number of items in the
 storage unit may be determined by adding this to <em>initial</em>. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
@@ -88905,7 +88905,7 @@ is inoperable or vice-versa. This property allows the service to report that one
 the other is not, without taking the storage unit out of service completely with
 <a href="#storage.getstorage.completion.properties.storage.unit1.status">status</a> or
 <a href="#storage.getstorage.completion.properties.storage.unit1.cash.status.replenishmentstatus">replenishmentStatus</a>.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>dispenseInoperative</code> - Dispense operations are possible and deposit operations are not possible on
 this recycling storage unit.</li>
@@ -89358,7 +89358,7 @@ Storage Unit Identifier to which this BanknoteNeutralization is linked. Otherwis
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -89377,12 +89377,12 @@ the index of the retract bin in XFS 3.x migration.</p>
 Minimum: 1
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer related items added to the unit since the last replenishment. The total number of items in the
+</td></tr><tr><td><a id="storage.storagechangedevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer-related items added to the unit since the last replenishment. The total number of items in the
 storage unit may be determined by adding this to <em>initial</em>. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
@@ -90060,7 +90060,7 @@ is inoperable or vice-versa. This property allows the service to report that one
 the other is not, without taking the storage unit out of service completely with
 <a href="#storage.getstorage.completion.properties.storage.unit1.status">status</a> or
 <a href="#storage.getstorage.completion.properties.storage.unit1.cash.status.replenishmentstatus">replenishmentStatus</a>.</p>
-<p>Following values are possible:</p>
+<p>The following values are possible:</p>
 <ul>
 <li><code>dispenseInoperative</code> - Dispense operations are possible and deposit operations are not possible on
 this recycling storage unit.</li>
@@ -90513,7 +90513,7 @@ Storage Unit Identifier to which this BanknoteNeutralization is linked. Otherwis
 </p><pre><code>Type: string, null
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer related contents, status, and configuration of the unit. May be null if not applicable.</p>
+</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer"></a><p>unit1/printer</p><p><p>The printer-related contents, status, and configuration of the unit. May be null if not applicable.</p>
 </p><pre><code>Type: object, null
 Default: null
 </code></pre>
@@ -90532,12 +90532,12 @@ the index of the retract bin in XFS 3.x migration.</p>
 Minimum: 1
 Required
 </code></pre>
-</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer related count as set at the last replenishment. May be null in events where status has not changed.</p>
+</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer.status.initial"></a><p>unit1/printer/status/initial</p><p><p>The printer-related count as set at the last replenishment. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0
 Default: null
 </code></pre>
-</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer related items added to the unit since the last replenishment. The total number of items in the
+</td></tr><tr><td><a id="storage.storagethresholdevent.event.description.unit1.printer.status.in"></a><p>unit1/printer/status/in</p><p><p>The printer-related items added to the unit since the last replenishment. The total number of items in the
 storage unit may be determined by adding this to <em>initial</em>. May be null in events where status has not changed.</p>
 </p><pre><code>Type: integer, null
 Minimum: 0

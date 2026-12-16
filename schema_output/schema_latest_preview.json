@@ -9969,7 +9969,7 @@
             "then": {
                 "properties": {
                     "payload": {
-                        "$ref": "/messages#/CashManagement.EndExchangeCompletion/2.0"
+                        "$ref": "/messages#/Storage.EndExchangeCompletion/2.0"
                     }
                 }
             }
@@ -17807,7 +17807,7 @@
                     }
                 }
             },
-            "CashManagement.EndExchangeCompletion": {
+            "Storage.EndExchangeCompletion": {
                 "2.0": {
                     "type": "object",
                     "properties": {
